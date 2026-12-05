@@ -25,6 +25,8 @@ Combina diseño, contenido, UX, analítica y optimización de conversión. La ex
 - [Automatización de procesos digitales](https://aripa.es/servicios#automatizacion-procesos)
 
 ## Insights destacados
+- [Formulario de contacto para pymes: qué pedir y qué quitar](https://aripa.es/formulario-contacto-pymes): Diseña un formulario de contacto que pida solo lo necesario, funcione en móvil y mida solicitudes reales sin perder calidad.
+- [Cómo medir la calidad de los leads con GA4 y el CRM](https://aripa.es/medir-calidad-leads-ga4-crm): Conecta lo que mide GA4 con lo que valida tu CRM: solicitudes recibidas, contactos cualificados y límites de atribución.
 - [Perfil de Empresa en Google para pymes](https://aripa.es/perfil-empresa-google-pymes): Cómo cuidar la información local para que las personas entiendan qué haces y cómo contactar.
 - [Search Console para pymes](https://aripa.es/search-console-pymes): Qué mirar antes de cambiar una web a partir de páginas, consultas y clics.
 - [Accesibilidad web para pymes](https://aripa.es/accesibilidad-web-pymes): Mejoras para que más personas entiendan la oferta y completen un formulario.

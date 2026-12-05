@@ -12,14 +12,23 @@
     { color: [160, 80, 180], r: 0.96, ax: 0.22, ay: 0.38, px: 0.79, py: 0.58, speed: 0.0000022 },
     { color: [220, 95, 160], r: 0.90, ax: 0.35, ay: 0.24, px: 0.42, py: 0.76, speed: 0.0000031 }
   ];
+  // Only broad, blurred gradients are painted. Let CSS scale the backing
+  // canvas to the hero while keeping raster work bounded on large displays.
+  const MAX_BACKING_PIXELS = 512 * 512;
   let visible = false;
   let frame = 0;
   let lastDraw = 0;
 
   function resize() {
-    canvas.width = Math.max(1, Math.round(hero.clientWidth));
-    canvas.height = Math.max(1, Math.round(hero.clientHeight));
-    draw(performance.now());
+    const width = Math.max(1, hero.clientWidth);
+    const height = Math.max(1, hero.clientHeight);
+    const scale = Math.min(1, Math.sqrt(MAX_BACKING_PIXELS / (width * height)));
+    // Keep even unusually narrow canvases within the area cap after rounding.
+    const backingWidth = Math.max(1, Math.min(MAX_BACKING_PIXELS, Math.floor(width * scale)));
+    const backingHeight = Math.max(1, Math.min(Math.floor(MAX_BACKING_PIXELS / backingWidth), Math.floor(height * scale)));
+    if (canvas.width !== backingWidth) canvas.width = backingWidth;
+    if (canvas.height !== backingHeight) canvas.height = backingHeight;
+    draw(motion.matches ? 0 : performance.now());
   }
   function draw(timestamp) {
     const width = canvas.width, height = canvas.height;

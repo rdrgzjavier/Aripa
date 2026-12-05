@@ -873,11 +873,12 @@ body { font-family: 'Inter', sans-serif; }
   ]
 }
 </script>
-<link rel="stylesheet" href="/assets/css/site-shell.css?v=20261004-2">
+<link rel="stylesheet" href="/assets/css/site-shell.css?v=20261205-1">
 <link rel="stylesheet" href="/assets/css/klaro-theme.css?v=20261004-1">
 <link rel="stylesheet" href="/assets/css/typography.css?v=20261004-1">
 </head>
 <body data-page="article" class="bg-background text-on-background selection:bg-secondary/30">
+<a class="aripa-skip-link" href="#main-content">Saltar al contenido principal</a>
 <!-- MOBILE DRAWER (hidden on md+) -->
 <div class="fixed inset-0 z-[70] invisible md:hidden" id="drawer" role="dialog" aria-modal="true" aria-label="Menú de navegación">
   <div class="absolute inset-0 opacity-0 transition-opacity duration-300" id="drawer-overlay"></div>
@@ -926,7 +927,7 @@ body { font-family: 'Inter', sans-serif; }
   </div>
 </header>
 
-  <main id="main-content" class="article-shell bg-white" data-track-section="article_content">
+  <main id="main-content" tabindex="-1" class="article-shell bg-white" data-track-section="article_content">
   <article class="max-w-[1440px] mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12">
     <div class="lg:col-span-8 lg:col-start-3">
     <nav class="flex flex-wrap items-center gap-2 text-sm text-on-surface-variant mb-6 md:mb-8" aria-label="Ruta de navegación"><a href="/" class="text-secondary hover:underline">Aripa</a><span aria-hidden="true">/</span><a href="/recursos" class="text-secondary hover:underline">Insights</a><span aria-hidden="true">/</span><span aria-current="page">Accesibilidad web: pequeñas mejoras que facilitan el contacto</span></nav>
@@ -935,7 +936,7 @@ body { font-family: 'Inter', sans-serif; }
         <p class="text-secondary font-bold tracking-widest text-[10px] uppercase mb-8"><a href="/recursos#growth-experimentacion" class="hover:underline underline-offset-4">UX y comportamiento</a></p>
         <h1 class="text-primary font-headline font-extrabold text-4xl md:text-6xl leading-[.95] tracking-tight mb-10">Accesibilidad web: pequeñas mejoras que facilitan el contacto</h1>
         <p class="text-on-surface-variant text-lg md:text-2xl leading-relaxed max-w-3xl">Qué revisar en una web de pyme para que más personas entiendan la oferta, naveguen y completen un formulario.</p>
-        <div class="mt-10 md:mt-12 pt-6 md:pt-8 border-t border-secondary/10 flex flex-wrap gap-4 text-[11px] font-bold uppercase tracking-widest text-primary/50 items-center">
+        <div class="mt-10 md:mt-12 pt-6 md:pt-8 border-t border-secondary/10 flex flex-wrap gap-4 text-[11px] font-bold uppercase tracking-widest text-on-surface-variant items-center">
           <a href="/sobre-aripa/" class="hover:underline underline-offset-4">Aripa</a>
           <span class="w-1 h-1 rounded-full bg-secondary/40"></span>
           <span>Publicado el 6 de octubre de 2026</span>
