@@ -49,6 +49,9 @@ Combina diseño, contenido, UX, analítica y optimización de conversión. La ex
 - [Contenido SEO para pymes](https://aripa.es/contenido-seo-pymes)
 - [SEO local para pymes de servicios](https://aripa.es/seo-local-pymes-servicios)
 
+- [Cómo medir las llamadas que genera tu web sin confundir clics con clientes](https://aripa.es/medir-llamadas-web-ga4): Aprende a medir los clics en el teléfono de tu web con GA4 y a distinguirlos de las llamadas atendidas y las oportunidades reales.
+- [¿Pongo precios en mi web si cada presupuesto es distinto?](https://aripa.es/precios-orientativos-web-servicios): Aprende cuándo mostrar un precio fijo, un «desde» o un rango en tu web de servicios, con ejemplos que ayudan al cliente a decidir.
+
 ## Entidad y fuente de verdad
 - Nombre oficial: Aripa
 - Ubicación: España
