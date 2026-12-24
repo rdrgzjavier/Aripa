@@ -53,6 +53,8 @@ Combina diseño, contenido, UX, analítica y optimización de conversión. La ex
 - [¿Pongo precios en mi web si cada presupuesto es distinto?](https://aripa.es/precios-orientativos-web-servicios): Aprende cuándo mostrar un precio fijo, un «desde» o un rango en tu web de servicios, con ejemplos que ayudan al cliente a decidir.
 - [¿Formulario de contacto o reserva online? Qué conviene a tu negocio](https://aripa.es/formulario-o-reserva-online-pymes): Decide si te conviene un formulario, una reserva online o ambos. Compara fricción, capacidad y contactos útiles antes de cambiar tu web.
 - [¿Una página web por cada localidad en la que trabajas? Cómo decidirlo](https://aripa.es/seo-local-paginas-por-localidad): Descubre cuándo crear una página específica para una sede o zona de servicio y cómo evitar páginas duplicadas que no ayudan al cliente.
+- [Qué debe decir tu web después de enviar un formulario de contacto](https://aripa.es/confirmacion-formulario-contacto): Qué mostrar tras recibir una solicitud: un mensaje claro, un plazo realista y qué hacer si el envío falla. Con ejemplos y una lista de pruebas.
+- [Voy a rediseñar mi web: ¿qué hago para no perder posicionamiento?](https://aripa.es/redisenar-web-sin-perder-seo): Qué URLs conservar al renovar tu web, cuándo usar redirecciones 301 y qué revisar antes y después de publicar. Con una tabla de ejemplo.
 
 ## Entidad y fuente de verdad
 - Nombre oficial: Aripa
