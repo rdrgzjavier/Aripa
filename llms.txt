@@ -3,6 +3,7 @@
 ## Sitio principal
 - [Home de Aripa](https://aripa.es/)
 - [Servicios de optimización digital](https://aripa.es/servicios)
+- [Marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes): SEO y GEO, creación y mejora de webs, conversión y medición para captar oportunidades.
 - [Insights](https://aripa.es/recursos)
 - [Casos y experiencia](https://aripa.es/casos/)
 - [Caso: Mamás de Cielo y Tierra](https://aripa.es/casos/mamas-de-cielo-y-tierra/)
