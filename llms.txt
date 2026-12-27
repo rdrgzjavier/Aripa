@@ -5,6 +5,7 @@
 - [Servicios de optimización digital](https://aripa.es/servicios)
 - [Marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes): SEO y GEO, creación y mejora de webs, conversión y medición para captar oportunidades.
 - [Insights](https://aripa.es/recursos)
+- [Calculadora de conversión web](https://aripa.es/calculadora-conversion-web): herramienta interactiva gratuita para simular consultas, clientes e ingresos según tráfico, conversión, cierre y valor por cliente. Los cálculos ocurren localmente y no requieren registro.
 - [Casos y experiencia](https://aripa.es/casos/)
 - [Caso: Mamás de Cielo y Tierra](https://aripa.es/casos/mamas-de-cielo-y-tierra/)
 - [Caso: auditoría SHIFTA by Elisava](https://aripa.es/casos/shifta-auditoria/)
