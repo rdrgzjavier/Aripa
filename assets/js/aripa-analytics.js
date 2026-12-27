@@ -46,6 +46,7 @@
     var group = 'site';
     if (pathName === 'home' || pathName === 'index') { pageType = 'home'; group = 'home'; }
     else if (pathName === 'servicios' || pathName === 'captacion' || pathName === 'marketing-digital-para-pymes') { pageType = 'service'; group = 'services'; }
+    else if (pathName === 'calculadora-conversion-web') { pageType = 'tool'; group = 'resources'; }
     else if (pathName === 'recursos') { pageType = 'resource_hub'; group = 'resources'; }
     else if (pathName === 'casos') { pageType = 'case_studies'; group = 'cases'; }
     else if (pathName.indexOf('casos/') === 0) { pageType = 'case_study'; group = 'cases'; }
