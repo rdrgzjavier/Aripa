@@ -3,9 +3,11 @@
   "version": "1.0.0",
   "description": "aripa — Consultoría de Crecimiento Digital",
   "scripts": {
-    "build": "tailwindcss -i input.css -o style.css --minify",
+    "build": "tailwindcss -i input.css -o style.css --minify && npm run generate:agent-content",
     "dev": "tailwindcss -i input.css -o style.css --watch",
-    "preview": "node scripts/preview.cjs"
+    "preview": "node scripts/preview.cjs",
+    "generate:agent-content": "node scripts/generate-agent-content.cjs",
+    "check:agent-content": "node scripts/generate-agent-content.cjs --check"
   },
   "devDependencies": {
     "@tailwindcss/container-queries": "^0.1.1",

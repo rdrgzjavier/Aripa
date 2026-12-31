@@ -427,7 +427,6 @@
       "url": "https://aripa.es/recursos",
       "description": "Artículos de Aripa sobre conversión, experiencia de usuario, medición y experimentación.",
       "isPartOf": {
-        "@type": "WebSite",
         "@id": "https://aripa.es/#website"
       },
       "mainEntity": {
@@ -529,21 +528,6 @@
           "url": "https://aripa.es/redisenar-web-sin-perder-seo"
         }
       ]
-    },
-    {
-      "@type": "Organization",
-      "@id": "https://aripa.es/#organization",
-      "name": "Aripa",
-      "url": "https://aripa.es/",
-      "logo": "https://aripa.es/assets/aripa-logo.png",
-      "knowsAbout": [
-        "CRO",
-        "UX",
-        "Analitica digital",
-        "SEO",
-        "GEO",
-        "Growth marketing"
-      ]
     }
   ]
 }
@@ -584,6 +568,70 @@
 <link rel="stylesheet" href="/assets/css/issue2-editorial.css?v=20261007-faq">
 <link rel="stylesheet" href="/assets/css/klaro-theme.css?v=20261004-1">
 <link rel="stylesheet" href="/assets/css/typography.css?v=20261004-1">
+<!-- aripa:agent-content:start -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://aripa.es/#organization",
+      "name": "Aripa",
+      "url": "https://aripa.es/",
+      "logo": "https://aripa.es/assets/aripa-logo.png",
+      "description": "Consultoría digital para pymes: webs, visibilidad orgánica, conversión y procesos digitales más sencillos.",
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "knowsLanguage": "es",
+      "sameAs": [
+        "https://www.linkedin.com/company/aripa/"
+      ],
+      "founder": {
+        "@id": "https://aripa.es/#javier-rodriguez"
+      },
+      "hasOfferCatalog": {
+        "@id": "https://aripa.es/servicios#catalogo"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://aripa.es/#website",
+      "name": "Aripa",
+      "url": "https://aripa.es/",
+      "inLanguage": "es",
+      "publisher": {
+        "@id": "https://aripa.es/#organization"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://aripa.es/#javier-rodriguez",
+      "name": "Javier Rodríguez de la Orden",
+      "jobTitle": "Fundador y consultor de optimización digital, CRO y growth",
+      "worksFor": {
+        "@id": "https://aripa.es/#organization"
+      },
+      "url": "https://aripa.es/sobre-aripa",
+      "sameAs": [
+        "https://www.linkedin.com/in/jro1"
+      ],
+      "knowsAbout": [
+        "CRO",
+        "UX/UI",
+        "Analítica digital",
+        "Comportamiento del usuario",
+        "Growth",
+        "Producto digital"
+      ]
+    }
+  ]
+}
+</script>
+<link rel="alternate" type="text/markdown" href="https://aripa.es/recursos.md">
+<link rel="describedby" type="text/plain" href="https://aripa.es/llms.txt">
+<!-- aripa:agent-content:end -->
 </head>
 <body data-page="resource_hub" class="bg-background text-on-background">
 <a class="aripa-skip-link" href="#main-content">Saltar al contenido principal</a>

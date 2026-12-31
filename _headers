@@ -18,4 +18,204 @@
 
 /assets/*
   Cache-Control: public, max-age=31536000, immutable
+# BEGIN generated agent headers
+# Rebuild with node scripts/generate-agent-content.cjs; noindex applies ONLY to alternate files.
+/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/>; rel="canonical"
 
+/servicios.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/servicios>; rel="canonical"
+
+/casos/shifta-auditoria/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/casos/shifta-auditoria/>; rel="canonical"
+
+/casos/mamas-de-cielo-y-tierra/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/casos/mamas-de-cielo-y-tierra/>; rel="canonical"
+
+/recursos.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/recursos>; rel="canonical"
+
+/geo-vs-seo.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/geo-vs-seo>; rel="canonical"
+
+/behavioral-economics-cro.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/behavioral-economics-cro>; rel="canonical"
+
+/landing-pages-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/landing-pages-pymes>; rel="canonical"
+
+/growth-marketing-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/growth-marketing-pymes>; rel="canonical"
+
+/web-posicionada-negocio.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/web-posicionada-negocio>; rel="canonical"
+
+/auditoria-web-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/auditoria-web-pymes>; rel="canonical"
+
+/analitica-pymes-decisiones.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/analitica-pymes-decisiones>; rel="canonical"
+
+/contenido-seo-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/contenido-seo-pymes>; rel="canonical"
+
+/captacion-leads-b2b-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/captacion-leads-b2b-pymes>; rel="canonical"
+
+/seo-local-pymes-servicios.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/seo-local-pymes-servicios>; rel="canonical"
+
+/arquitectura-contenidos-seo-geo.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/arquitectura-contenidos-seo-geo>; rel="canonical"
+
+/sobre-aripa.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/sobre-aripa>; rel="canonical"
+
+/casos/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/casos/>; rel="canonical"
+
+/seo-busqueda-ia-paginas-servicio.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/seo-busqueda-ia-paginas-servicio>; rel="canonical"
+
+/inp-web-movil-conversion.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/inp-web-movil-conversion>; rel="canonical"
+
+/ga4-consentimiento-leads.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/ga4-consentimiento-leads>; rel="canonical"
+
+/automatizar-consultas-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/automatizar-consultas-pymes>; rel="canonical"
+
+/experimentar-poco-trafico.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/experimentar-poco-trafico>; rel="canonical"
+
+/perfil-empresa-google-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/perfil-empresa-google-pymes>; rel="canonical"
+
+/search-console-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/search-console-pymes>; rel="canonical"
+
+/accesibilidad-web-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/accesibilidad-web-pymes>; rel="canonical"
+
+/lcp-web-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/lcp-web-pymes>; rel="canonical"
+
+/datos-estructurados-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/datos-estructurados-pymes>; rel="canonical"
+
+/formulario-contacto-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/formulario-contacto-pymes>; rel="canonical"
+
+/medir-calidad-leads-ga4-crm.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/medir-calidad-leads-ga4-crm>; rel="canonical"
+
+/medir-llamadas-web-ga4.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/medir-llamadas-web-ga4>; rel="canonical"
+
+/precios-orientativos-web-servicios.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/precios-orientativos-web-servicios>; rel="canonical"
+
+/formulario-o-reserva-online-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/formulario-o-reserva-online-pymes>; rel="canonical"
+
+/seo-local-paginas-por-localidad.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/seo-local-paginas-por-localidad>; rel="canonical"
+
+/confirmacion-formulario-contacto.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/confirmacion-formulario-contacto>; rel="canonical"
+
+/redisenar-web-sin-perder-seo.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/redisenar-web-sin-perder-seo>; rel="canonical"
+
+/marketing-digital-para-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/marketing-digital-para-pymes>; rel="canonical"
+
+/conversion-movil-vs-escritorio-ga4.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/conversion-movil-vs-escritorio-ga4>; rel="canonical"
+
+/conseguir-resenas-google-pymes.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Robots-Tag: noindex, follow
+  Link: <https://aripa.es/conseguir-resenas-google-pymes>; rel="canonical"
+
+/llms-full.txt
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: noindex, follow
+# END generated agent headers
