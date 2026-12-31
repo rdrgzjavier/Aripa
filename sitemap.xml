@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://aripa.es/recursos</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/geo-vs-seo</loc>
@@ -30,7 +30,7 @@
   </url>
   <url>
     <loc>https://aripa.es/landing-pages-pymes</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/growth-marketing-pymes</loc>
@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://aripa.es/analitica-pymes-decisiones</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/contenido-seo-pymes</loc>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://aripa.es/seo-local-pymes-servicios</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/arquitectura-contenidos-seo-geo</loc>
@@ -92,7 +92,7 @@
     <loc>https://aripa.es/experimentar-poco-trafico</loc>
     <lastmod>2026-10-04</lastmod>
   </url>
-  <url><loc>https://aripa.es/perfil-empresa-google-pymes</loc><lastmod>2026-10-06</lastmod></url>
+  <url><loc>https://aripa.es/perfil-empresa-google-pymes</loc><lastmod>2026-12-31</lastmod></url>
   <url><loc>https://aripa.es/search-console-pymes</loc><lastmod>2026-10-06</lastmod></url>
   <url><loc>https://aripa.es/accesibilidad-web-pymes</loc><lastmod>2026-10-06</lastmod></url>
   <url><loc>https://aripa.es/lcp-web-pymes</loc><lastmod>2026-10-06</lastmod></url>
@@ -132,5 +132,13 @@
   <url>
     <loc>https://aripa.es/marketing-digital-para-pymes</loc>
     <lastmod>2026-12-27</lastmod>
+  </url>
+  <url>
+    <loc>https://aripa.es/conversion-movil-vs-escritorio-ga4</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://aripa.es/conseguir-resenas-google-pymes</loc>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>
