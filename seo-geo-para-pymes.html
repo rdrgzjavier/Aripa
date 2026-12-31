@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SEO y GEO para pymes | Aripa</title>
+<meta name="description" content="Servicio SEO y GEO para pymes: diagnóstico de visibilidad, mejoras técnicas y contenidos, seguimiento de búsquedas y citas en IA. Sin prometer posiciones."/>
+
+
+
+<script defer src="https://api.kiprotect.com/v1/privacy-managers/e3cb79646023d0b96b4c9ac607166e87/klaro.js"></script>
+
+<!-- GTM Consent Mode Default State -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied',
+    'wait_for_update': 500
+  });
+</script>
+
+
+
+<link rel="canonical" href="https://aripa.es/seo-geo-para-pymes"/>
+<meta name="robots" content="index, follow">
+<link rel="stylesheet" href="/style.css?v=20261003-2">
+
+<style>
+  :root {
+    --color-primary:               220 80% 14%;
+    --color-primary-container:     225 51% 23%;
+    --color-secondary:             261 84% 63%;
+    --color-secondary-container:   264 97% 74%;
+    --color-on-primary-container:  224 34% 66%;
+    --color-background:            20  33% 98%;
+    --color-surface:               20  33% 98%;
+    --color-surface-container-low: 24  20% 95%;
+    --color-on-background:         180  2% 11%;
+    --color-on-surface:            180  2% 11%;
+    --color-on-surface-variant:    234  5% 29%;
+    --color-outline-variant:       246  9% 80%;
+    --color-wa-light:              145 63% 49%;
+    --color-wa-dark:               170 79% 31%;
+    --duration-fast:    150ms;
+    --duration-base:    300ms;
+    --duration-slow:    500ms;
+    --ease-out-expo:    cubic-bezier(0.16, 1, 0.3, 1);
+    --ease-spring:      cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+  body { font-family: 'Inter', sans-serif; }
+  .font-brand { font-family: 'Inter', sans-serif; }
+  .font-headline { font-family: 'Inter', sans-serif; }
+  .icon-svg { width: 24px; height: 24px; fill: currentColor; display: inline-block; vertical-align: middle; }
+
+  :focus-visible { outline: 2px solid #6c45c0; outline-offset: 3px; border-radius: 4px; }
+
+  .skip-nav { position: absolute; top: -100%; left: 1rem; z-index: 9999; padding: 0.5rem 1rem; background: #6c45c0; color: #fff; font-weight: 700; border-radius: 0 0 8px 8px; text-decoration: none; transition: top 150ms; }
+  .skip-nav:focus { top: 0; }
+
+  .btn-after {
+    background: linear-gradient(180deg, #7c3aed 0%, #6d28d9 100%);
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.3), 0 8px 16px -4px rgba(108,69,192,0.5);
+    border: 1px solid rgba(124, 58, 237, 0.5);
+  }
+
+  #site-header {
+    position: fixed; top: 0; width: 100%; z-index: 50; background-color: transparent; backdrop-filter: blur(0px); box-shadow: none; border-bottom: 1px solid transparent; transition: background-color var(--duration-base) var(--ease-out-expo), backdrop-filter var(--duration-base) var(--ease-out-expo), box-shadow var(--duration-base) var(--ease-out-expo), border-color var(--duration-base) var(--ease-out-expo);
+  }
+  #site-header .header-inner { height: 4.25rem; transition: height var(--duration-base) var(--ease-out-expo), padding var(--duration-base) var(--ease-out-expo); }
+  #site-header.is-sticky { background-color: rgba(6, 21, 66, 0.82); backdrop-filter: blur(14px); border-bottom-color: rgba(255,255,255,0.08); box-shadow: 0 20px 48px -18px rgba(0,0,0,0.45); }
+  #site-header.is-sticky .header-inner { height: 3.9rem; }
+  @media (min-width: 768px) { #site-header .header-inner { height: 5rem; } #site-header.is-sticky .header-inner { height: 4.35rem; } }
+
+
+
+  #sticky-bottom-bar { transform: translateY(100%); transition: transform var(--duration-base) cubic-bezier(0.4,0,0.2,1), visibility var(--duration-base); visibility: hidden; position: fixed; bottom: 0; left: 0; right: 0; background: white; border-top: 1px solid rgba(6,21,66,0.05); z-index: 40; }
+  #sticky-bottom-bar.visible { transform: translateY(0); visibility: visible; }
+
+  #mobile-bottom-nav { position: fixed; left: 0; right: 0; bottom: 0; transform: translateY(100%); transition: transform 0.4s cubic-bezier(0.4,0,0.2,1); padding-bottom: max(12px, env(safe-area-inset-bottom, 0px)); background: linear-gradient(160deg, rgba(12, 26, 84, 0.88) 0%, rgba(43, 32, 105, 0.86) 52%, rgba(94, 54, 150, 0.78) 100%); border-top: 1px solid rgba(255,255,255,0.14); box-shadow: 0 -14px 38px rgba(5, 8, 24, 0.35); backdrop-filter: blur(16px); z-index: 60; visibility: hidden; }
+  .scrolled #mobile-bottom-nav { transform: translateY(0); visibility: visible; }
+  #mobile-bottom-nav .btn-after { background: linear-gradient(180deg, rgba(255,255,255,0.98) 0%, rgba(238, 231, 255, 0.96) 100%); color: #161341; border: 1px solid rgba(255,255,255,0.7); box-shadow: 0 1px 0 rgba(255,255,255,0.9) inset, 0 8px 22px rgba(17, 14, 58, 0.28); }
+
+  /* --- Modal System --- */
+  body.modal-open { overflow: hidden; overscroll-behavior: contain; }
+  .modal-overlay { position: fixed; inset: 0; width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; background: rgba(6, 21, 66, 0.85); backdrop-filter: blur(12px); z-index: 100; padding: 1.5rem; opacity: 0; pointer-events: none; transition: opacity 0.3s ease; }
+  .modal-overlay.active { opacity: 1; pointer-events: auto; }
+  .modal-panel { background: white; width: 100%; max-width: 36rem; border-radius: 2rem; position: relative; max-height: 90vh; overflow-y: auto; box-shadow: 0 30px 60px -12px rgba(0, 0, 0, 0.4); transform: scale(0.95); transition: transform 0.3s var(--ease-spring); }
+  .modal-overlay.active .modal-panel { transform: scale(1); }
+  .form-input { width: 100%; background: #f7f3f2; border: 2px solid transparent; border-radius: 1rem; padding: 1rem 1.5rem; font-size: 1rem; transition: all 0.2s ease; color: var(--color-on-background); }
+  .form-input:focus { outline: none; background: white; border-color: var(--color-secondary); box-shadow: 0 0 0 4px rgba(108, 69, 192, 0.1); }
+  .form-label { display: block; font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; color: rgba(6, 21, 66, 0.4); margin-bottom: 0.75rem; margin-left: 0.25rem; }
+  .form-field { display: block; }
+  .form-field > .form-label { margin-bottom: 0.75rem; }
+  .form-field > .form-input, .form-field > .relative { margin-top: 0 !important; }
+  .btn-submit { width: 100%; background: linear-gradient(135deg, #8b5cf6 0%, #6d28d9 100%); color: white; font-weight: 800; text-transform: uppercase; letter-spacing: 0.1em; padding: 1.25rem; border-radius: 1.25rem; box-shadow: 0 10px 25px -5px rgba(109, 40, 217, 0.4); transition: all 0.3s ease; }
+
+  /* Hero Adjustments */
+  #hero-section.hero-v6 { position: relative; min-height: 85svh; padding: 7.5rem 1.5rem 5rem; overflow: hidden; isolation: isolate; display: flex; align-items: center; justify-content: center; background: radial-gradient(circle at 65% 45%, rgba(128, 71, 163, .86), transparent 48%), linear-gradient(135deg, #0e1240 0%, #28205d 58%, #4b2b70 100%); }
+  #hero-section .av6-canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -3; }
+  #hero-section .av6-grain { position: absolute; inset: 0; z-index: -2; pointer-events: none; background-size: 220px; mix-blend-mode: overlay; opacity: 0.6; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.72' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.055'/%3E%3C/svg%3E"); }
+  #hero-section .av6-content { max-width: 920px; margin: 0 auto; text-align: center; }
+  #hero-section .av6-title { font-size: clamp(2.25rem, 6vw, 3.75rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 800; margin-bottom: 24px; text-shadow: 0 2px 24px rgba(0,0,0,0.2); color: white; }
+  #hero-section .av6-sub { max-width: 640px; margin: 0 auto 40px; font-size: clamp(1rem, 2vw, 1.25rem); line-height: 1.6; color: rgba(255,255,255,0.9); }
+  #hero-section .av6-btn-primary { min-width: 260px; background: linear-gradient(180deg, rgba(255,255,255,0.99) 0%, rgba(241, 236, 255, 0.95) 100%); color: #171443; border-radius: 12px; padding: 20px 36px; font-weight: 700; border: 1px solid rgba(255,255,255,0.72); box-shadow: inset 0 1px 0 rgba(255,255,255,0.9), 0 12px 28px rgba(15, 8, 44, 0.3); }
+  @media (min-width: 1024px) { #hero-section.hero-v6 { height: 800px; min-height: 800px; padding: 0; } }
+
+  /* New Expertise Blocks Component */
+  .expertise-block { padding: 4rem 0; border-bottom: 1px solid rgba(6, 21, 66, 0.04); }
+  .expertise-block:last-child { border-bottom: none; }
+  .expertise-inner { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: center; }
+  @media (min-width: 1024px) { .expertise-inner { grid-template-columns: 1fr 1fr; gap: 6rem; } .expertise-inner.reversed { direction: rtl; } .expertise-inner.reversed > * { direction: ltr; } }
+  .expertise-label { font-size: 11px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.2em; color: #6b38fb; margin-bottom: 1.5rem; display: block; }
+  .expertise-title { font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.02em; color: #061542; margin-bottom: 1.5rem; }
+  .expertise-text { font-size: 1.1rem; line-height: 1.7; color: #4b5563; margin-bottom: 2rem; }
+  .expertise-list { list-style: none; padding: 0; margin: 0 0 2.5rem 0; display: grid; grid-template-columns: 1fr; gap: 0.75rem; }
+  @media (min-width: 640px) { .expertise-list { grid-template-columns: 1fr 1fr; } }
+  .expertise-item { display: flex; align-items: center; gap: 0.75rem; font-weight: 600; color: #061542; font-size: 0.9rem; }
+  .expertise-item svg { color: #6b38fb; width: 1.15rem; height: 1.15rem; }
+  .btn-expertise { display: inline-flex; align-items: center; gap: 0.75rem; background: #061542; color: white; padding: 0.85rem 1.75rem; border-radius: 1rem; font-weight: 700; transition: all 0.3s ease; font-size: 0.9rem; }
+  .btn-expertise:hover { background: #6b38fb; transform: translateY(-2px); box-shadow: 0 10px 25px rgba(107, 56, 251, 0.25); }
+  .expertise-image-container { display: flex; justify-content: center; }
+  .expertise-img { width: 100%; max-width: 480px; height: auto; border-radius: 2.5rem; box-shadow: 0 20px 40px rgba(6, 21, 66, 0.08); border: 1px solid rgba(6, 21, 66, 0.05); }
+  .expertise-visual { width: 100%; max-width: 520px; border-radius: 2rem; overflow: hidden; background: #ffffff; box-shadow: 0 22px 44px rgba(6, 21, 66, 0.10); border: 1px solid rgba(6, 21, 66, 0.06); }
+  .expertise-visual img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+
+  /* Klaro Consent Manager Customization - FINAL VERSION (LAYER 2 REFINED) */
+  #klaro, #klaro .klaro { margin: 0 !important; padding: 0 !important; z-index: 999999999 !important; }
+  body:has(#klaro .klaro .cm-modal.cm-shown) { overflow: hidden !important; }
+  body:has(#klaro .cookie-notice) { overflow: hidden !important; }
+  #klaro .klaro .cookie-notice { background-color: #ffffff !important; color: #061542 !important; border-radius: 0 !important; box-shadow: 0 -15px 35px rgba(0, 0, 0, 0.2) !important; border-top: 1px solid #f3f4f6 !important; padding: 0 !important; position: fixed !important; bottom: 0 !important; left: 0 !important; right: 0 !important; width: 100% !important; max-width: 100% !important; z-index: 999999999 !important; margin: 0 !important; transform: none !important; }
+  #klaro .klaro .cookie-notice .cn-body { max-width: 1200px !important; margin: 0 auto !important; padding: 20px !important; display: flex !important; flex-direction: column !important; gap: 20px !important; }
+  #klaro .klaro .cookie-notice .cn-body p { color: #061542 !important; font-size: 1rem !important; line-height: 1.5 !important; font-weight: 500 !important; margin: 0 !important; }
+  #klaro .klaro .cookie-notice .cn-ok { display: flex !important; flex-direction: column !important; gap: 8px !important; width: 100% !important; padding: 10px 4px !important; }
+  #klaro .klaro .cookie-notice .cn-ok > * { width: 100% !important; margin: 0 !important; flex: 1 1 100% !important; display: block !important; text-align: center !important; }
+  #klaro .klaro .cookie-notice .cn-ok .cm-btn, #klaro .klaro .cookie-notice .cn-ok .cm-link, #klaro .klaro .cookie-notice .cn-ok a { width: 100% !important; margin: 0 !important; padding: 12px !important; display: block !important; text-align: center !important; box-sizing: border-box !important; }
+  @media (min-width: 1024px) { #klaro .klaro .cookie-notice .cn-body { flex-direction: row !important; justify-content: space-between !important; flex-wrap: nowrap !important; align-items: center !important; gap: 40px !important; display: flex !important; } #klaro .klaro .cookie-notice .cn-body p { max-width: 55% !important; margin: 0 !important; } #klaro .klaro .cookie-notice .cn-ok { flex-direction: row !important; flex-wrap: nowrap !important; width: auto !important; min-width: max-content !important; max-width: none !important; gap: 16px !important; align-items: center !important; justify-content: flex-end !important; display: flex !important; } #klaro .klaro .cookie-notice .cn-buttons .cm-btn:first-child { margin-right: 16px !important; } #klaro .klaro .cookie-notice .cn-buttons { display: flex !important; flex-direction: row !important; margin: 0 !important; padding: 0 !important; } #klaro .klaro .cookie-notice .cn-ok > *, #klaro .klaro .cookie-notice .cn-ok .cm-btn, #klaro .klaro .cookie-notice .cn-ok .cm-link, #klaro .klaro .cookie-notice .cn-ok a { width: auto !important; margin: 0 !important; flex: 0 0 auto !important; display: inline-block !important; white-space: nowrap !important; } }
+  @media (max-width: 767px) { #klaro .klaro .cookie-notice .cn-ok .cm-btn { width: 100% !important; display: block !important; margin-bottom: 8px !important; } #klaro .klaro .cookie-notice .cn-ok .cm-btn:last-child { margin-bottom: 0 !important; } }
+
+  /* Layer 2 (Modal) Styling - Exact sync with Index */
+  #klaro .klaro .cm-modal .cm-panel .cm-header, #klaro .klaro .cm-header { background-color: #ffffff !important; background: #ffffff !important; color: #061542 !important; }
+  #klaro .klaro .cm-modal .cm-panel .cm-header * { color: #061542 !important; }
+  #klaro .klaro .cm-modal .cm-header .cm-close { color: #061542 !important; }
+  #klaro .klaro .cm-modal .cm-body { padding: 20px !important; background: #fff !important; }
+  #klaro .klaro .cm-modal p, #klaro .klaro .cm-modal span, #klaro .klaro .cm-modal div, #klaro .klaro .cm-modal .cm-app-description, #klaro .klaro .cm-modal .cm-app-title, #klaro .klaro .cm-modal .cm-list-description, #klaro .klaro .cm-modal .cm-purpose-description { color: #061542 !important; opacity: 1 !important; visibility: visible !important; }
+  #klaro .klaro .cm-modal .cm-list-label .cm-switch .slider { background-color: #d1d5db !important; transition: background-color 0.3s ease !important; }
+  #klaro .klaro .cm-modal .cm-list-label .cm-switch input:checked + .slider, #klaro .klaro .cm-modal .cm-list-label .cm-switch.is-checked .slider, #klaro .klaro .cm-modal .cm-list-input:checked + .cm-list-label .slider, #klaro .klaro .cm-modal .cm-list-input:checked + .cm-list-label .cm-switch .slider { background-color: #22c55e !important; }
+  #klaro .klaro .cm-modal .cm-footer { border-top: 1px solid #f3f4f6 !important; background: #fff !important; padding: 20px !important; display: flex !important; flex-wrap: wrap !important; gap: 10px !important; }
+  #klaro .klaro .cm-modal .cm-footer .cm-btn { flex: 1 1 auto !important; min-width: 120px !important; }
+  #klaro .klaro .cm-powered-by { display: none !important; }
+  @media (max-width: 767px) { #klaro .klaro .cm-modal .cm-panel .cm-footer, #klaro .klaro .cm-footer, #klaro .klaro .cm-footer .cm-buttons, #klaro .klaro .cm-footer-buttons { display: flex !important; flex-direction: column !important; flex-flow: column nowrap !important; gap: 6px !important; padding: 10px 4px !important; height: auto !important; width: 100% !important; } #klaro .klaro .cm-modal .cm-panel .cm-footer .cm-btn, #klaro .klaro .cm-footer .cm-btn, #klaro .klaro .cm-footer .cm-buttons .cm-btn, #klaro .klaro .cm-btn { width: 100% !important; max-width: 100% !important; margin: 2px 0 !important; display: block !important; flex: 1 1 100% !important; } }
+
+  #klaro .klaro .cm-btn { border-radius: 16px !important; font-weight: 700 !important; padding: 14px 32px !important; border: none !important; width: 100% !important; text-align: center !important; font-size: 0.95rem !important; box-shadow: none !important; cursor: pointer !important; margin: 8px 0 !important; }
+  @media (min-width: 1024px) { #klaro .klaro .cm-btn { width: auto !important; margin: 0 12px !important; } }
+  #klaro .klaro .cm-btn-success { background-color: #6b38fb !important; color: #ffffff !important; order: 3 !important; }
+  #klaro .klaro .cm-btn-danger, #klaro .klaro .cm-btn-info, #klaro .klaro .cm-btn-second, #klaro .klaro .cm-btn-decline { background-color: #f3f4f6 !important; color: #4b5563 !important; order: 2 !important; }
+  #klaro .klaro .cm-link { color: #6b38fb !important; font-weight: 700 !important; text-decoration: none !important; font-size: 0.95rem !important; padding: 0 !important; background: none !important; width: 100% !important; display: flex !important; align-items: center !important; justify-content: center !important; order: 1 !important; border: none !important; margin: 12px 0 !important; }
+  @media (min-width: 1024px) { #klaro .klaro .cm-link { width: auto !important; padding: 14px 0 !important; display: inline-flex !important; line-height: 1 !important; margin: 0 12px !important; } }
+  body:has(#klaro .cookie-notice)::before { content: '' !important; position: fixed !important; inset: 0 !important; background: rgba(6, 21, 66, 0.8) !important; backdrop-filter: blur(10px) !important; z-index: 99999997 !important; pointer-events: auto !important; }
+
+  .reveal-ready { transition: opacity 1s var(--ease-out-expo), transform 1s var(--ease-out-expo); }
+  .reveal-hidden { opacity: 0; transform: translateY(30px); }
+  .reveal-visible { opacity: 1; transform: translateY(0); }
+</style>
+
+
+
+
+<meta property="og:title" content="SEO y GEO para pymes | Aripa"/>
+<meta property="og:description" content="Servicio SEO y GEO para pymes: diagnóstico de visibilidad, mejoras técnicas y contenidos, seguimiento de búsquedas y citas en IA. Sin prometer posiciones."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://aripa.es/seo-geo-para-pymes"/>
+<meta property="og:image" content="https://aripa.es/assets/aripa-social-preview-v2.png"/>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/png">
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="SEO y GEO para pymes | Aripa"/>
+<meta name="twitter:description" content="Servicio SEO y GEO para pymes: diagnóstico de visibilidad, mejoras técnicas y contenidos, seguimiento de búsquedas y citas en IA. Sin prometer posiciones."/>
+<meta name="twitter:image" content="https://aripa.es/assets/aripa-social-preview-v2.png">
+
+<link rel="stylesheet" href="/assets/css/site-shell.css?v=20261205-1">
+<link rel="stylesheet" href="/assets/css/issue2-editorial.css?v=20261007-faq-width">
+<link rel="stylesheet" href="/assets/css/klaro-theme.css?v=20261004-1">
+<link rel="stylesheet" href="/assets/css/typography.css?v=20261004-1">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://aripa.es/seo-geo-para-pymes#webpage",
+      "url": "https://aripa.es/seo-geo-para-pymes",
+      "name": "SEO y GEO para pymes | Aripa",
+      "description": "Servicio SEO y GEO para pymes: diagnóstico de visibilidad, mejoras técnicas y contenidos, seguimiento de búsquedas y citas en IA. Sin prometer posiciones.",
+      "inLanguage": "es",
+      "mainEntity": {
+        "@id": "https://aripa.es/seo-geo-para-pymes#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://aripa.es/seo-geo-para-pymes#service",
+      "name": "SEO y GEO para pymes",
+      "serviceType": "Consultoría SEO y visibilidad en experiencias de búsqueda con IA",
+      "description": "Diagnóstico de visibilidad orgánica y generativa, priorización y mejoras web según alcance, con seguimiento opcional.",
+      "provider": {
+        "@id": "https://aripa.es/#organization"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "España"
+      },
+      "audience": {
+        "@type": "BusinessAudience",
+        "audienceType": "Pymes y autónomos"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Aripa",
+          "item": "https://aripa.es/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Servicios",
+          "item": "https://aripa.es/servicios"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "SEO y GEO para pymes",
+          "item": "https://aripa.es/seo-geo-para-pymes"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://aripa.es/seo-geo-para-pymes#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre SEO y GEO?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "SEO ayuda a que tu web pueda descubrirse y resultar relevante en buscadores. GEO analiza y mejora cómo se comprende y puede citarse tu contenido en respuestas generadas con IA. Comparten fundamentos y no son garantías de aparición."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Es imprescindible tener llms.txt o contenidos en Markdown?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Google explica que estos formatos no son necesarios para aparecer en sus respuestas generativas. Pueden facilitar el acceso de herramientas compatibles, pero no sustituyen una web indexable, clara y fiable."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Garantizáis salir en ChatGPT, Gemini o Google?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Las respuestas y resultados cambian según la consulta, el contexto y el sistema. Acordamos cómo observar la evolución, no una posición ni un número fijo de citas o clientes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué necesito para iniciar el diagnóstico?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tu web, información pública sobre tus servicios y el público al que quieres llegar. Si tienes Search Console o analítica y decides compartir acceso autorizado, podremos contrastar las señales con datos reales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿El diagnóstico incluye los cambios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La revisión y la hoja de ruta son un trabajo independiente. Si quieres que apliquemos mejoras, definimos una fase de implementación concreta y su presupuesto antes de empezar."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cuesta y cuándo se ven resultados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Depende del alcance, la demanda, la situación de tu web y la competencia. Acordamos presupuesto y calendario antes de iniciar el trabajo y revisamos la evolución con criterios claros, sin prometer plazos de posicionamiento."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<style>
+/* Landing comercial: composición específica sobre el sistema visual de Aripa. */
+.pymes-landing { color:#061542; background:#fcf9f8; }
+.pymes-wrap { max-width:1440px; margin:0 auto; padding:0 48px; }
+.pymes-landing .pymes-hero { padding:clamp(7rem,11vw,10rem) 0 clamp(4rem,8vw,7.5rem); background:radial-gradient(ellipse at 86% 30%,#50318b 0,transparent 58%),linear-gradient(140deg,#061542 18%,#161b4c 65%,#302163); color:#fff; }
+.pymes-breadcrumb ol {display:flex;flex-wrap:wrap;gap:.65rem;list-style:none;padding:0;margin:0 0 2.75rem;color:#ddd5fa;font-size:.875rem;}
+.pymes-breadcrumb a {text-decoration:underline;text-underline-offset:3px;}
+.pymes-hero-grid { display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,.8fr); gap:clamp(2rem,6vw,6rem); align-items:center; }
+.pymes-kicker {font-size:.875rem;font-weight:600;letter-spacing:.04em;color:#e5d7ff;margin:0 0 1.15rem;}
+.pymes-hero h1 {font-size:clamp(2.7rem,5.25vw,4.5rem);font-weight:800;letter-spacing:-.05em;line-height:1.04;margin:0 0 1.5rem;text-wrap:balance;color:#fff;}
+.pymes-lead {font-size:clamp(1rem,1.65vw,1.25rem);line-height:1.65;color:#f0ecfc;max-width:660px;}
+.pymes-actions {display:flex;flex-wrap:wrap;gap:1rem;align-items:center;margin-top:1.75rem;}
+.pymes-secondary {display:inline-flex;align-items:center;min-height:44px;color:#fff;font-weight:600;text-decoration:underline;text-underline-offset:4px;}
+.pymes-note {font-size:.875rem;color:#d9d3ef;line-height:1.5;margin:1.25rem 0 0;}
+.pymes-map {padding:2rem;border:1px solid rgba(255,255,255,.25);border-radius:24px;background:rgba(255,255,255,.075);box-shadow:0 20px 70px rgba(0,0,0,.18);}
+.pymes-map-eyebrow {color:#e5d7ff;font-size:.875rem;font-weight:600;margin:0 0 1rem;}
+.pymes-map ol {list-style:none;padding:0;margin:0;}
+.pymes-map li {display:grid;grid-template-columns:2.5rem minmax(0,1fr);gap:1rem;border-top:1px solid rgba(255,255,255,.2);padding:1.25rem 0;align-items:start;}
+.pymes-map li>span {color:#e5d7ff;font-weight:600;font-size:.875rem;padding-top:.3rem;}
+.pymes-map li h2 {font-size:1.3rem;letter-spacing:-.02em;color:#fff;font-weight:700;margin:0 0 .4rem;}
+.pymes-map li p {font-size:.95rem;line-height:1.55;color:#f0ecfc;margin:0;}
+.pymes-map small {display:block;font-size:.75rem;line-height:1.5;color:#dad2ee;margin-top:.7rem;}
+.pymes-section {padding:clamp(4rem,6vw,5rem) 0;}
+.pymes-soft {background:#f2effa;}
+.pymes-heading {font:800 clamp(1.9rem,3.8vw,3rem)/1.1 Inter,sans-serif;letter-spacing:-.04em;color:#061542;margin:.75rem 0 1.25rem;text-wrap:balance;}
+.pymes-intro {max-width:780px;font-size:1.06rem;line-height:1.7;color:#45464f;margin:0 0 2.5rem;}
+.pymes-services,.pymes-cases {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem;}
+.pymes-card,.pymes-case {padding:clamp(1.5rem,3vw,2.4rem);border:1px solid #e4dff2;border-radius:16px;background:white;min-width:0;}
+.pymes-card-index {font-size:.75rem;font-weight:700;letter-spacing:.08em;color:#6c45c0;}
+.pymes-card h3,.pymes-case h3,.pymes-method h3 {font-size:clamp(1.125rem,2vw,1.5rem);font-weight:700;line-height:1.25;letter-spacing:-.025em;margin:.75rem 0;}
+.pymes-card p,.pymes-case p,.pymes-method p,.pymes-faq>div>p:not(.phase1-eyebrow) {color:#45464f;line-height:1.65;font-size:1rem;margin:0 0 1.25rem;}
+.pymes-card a {display:inline-block;margin:.3rem 1rem .25rem 0;}
+.pymes-method {list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2rem;padding:0;margin:0;}
+.pymes-method li {border-top:1px solid #d5c9e8;padding-top:1.5rem;}
+.pymes-method li>span {font-size:1.5rem;font-weight:600;color:#6c45c0;}
+.pymes-case img {width:auto;max-width:160px;height:56px;object-fit:contain;object-position:left center;margin-bottom:1.2rem;}
+.pymes-case-more {margin-top:1.5rem;}
+.pymes-faq {display:grid;grid-template-columns:minmax(0,.65fr) minmax(0,1.35fr);gap:3rem;align-items:start;}
+.pymes-faq .aripa-faq-list {width:100%;margin:0;}
+.pymes-landing a:focus-visible {outline:3px solid #7c3aed;outline-offset:4px;}
+.pymes-hero a:focus-visible {outline-color:#fff;}
+@media(max-width:860px){.pymes-wrap{padding:0 24px}.pymes-hero-grid,.pymes-faq{grid-template-columns:1fr;gap:2rem}.pymes-hero h1{text-wrap:initial}.pymes-map{padding:1.5rem}.pymes-breadcrumb ol{margin-bottom:1.5rem}.pymes-method{gap:1rem}.pymes-hero .pymes-actions{align-items:flex-start}}
+@media(max-width:640px){.pymes-services,.pymes-cases,.pymes-method{grid-template-columns:1fr}.pymes-actions .cta-core{width:100%;text-align:center;justify-content:center}.pymes-hero-grid{gap:2.5rem}.pymes-faq{gap:1.25rem}}
+
+/* El sistema tipográfico compartido prioriza los H2 de sección; aquí son rótulos del esquema. */
+.pymes-landing .pymes-map li h2 {font-size:clamp(1.2rem,1.8vw,1.5rem)!important;line-height:1.2!important;letter-spacing:-.02em!important;margin:0 0 .4rem!important;}
+.pymes-landing .pymes-actions .cta-core {display:inline-flex!important;align-items:center;justify-content:center;min-height:54px;padding:0.9rem 1.65rem!important;border-radius:12px!important;font-size:.875rem!important;line-height:1.4!important;background:linear-gradient(180deg,#fff,#eee7ff)!important;color:#161341!important;border:1px solid rgba(255,255,255,.7);box-shadow:0 8px 22px rgba(17,14,58,.28);text-decoration:none;}
+.pymes-landing .pymes-actions .cta-core:hover {background:#e5d7ff!important;}
+.pymes-landing .pymes-card h3,.pymes-landing .pymes-case h3,.pymes-landing .pymes-method h3 {font-size:clamp(1.15rem,2vw,1.5rem)!important;line-height:1.25!important;}
+.pymes-landing .pymes-heading {font-size:clamp(1.9rem,3.8vw,3rem)!important;line-height:1.1!important;}
+</style>
+<link rel="icon" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="icon" href="/assets/favicon-64.png" sizes="64x64">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+</head>
+<body data-page="services" class="bg-background text-on-background">
+<a class="aripa-skip-link" href="#main-content">Saltar al contenido principal</a>
+
+<!-- HEADER -->
+<header id="site-header" class="aripa-header aripa-hero-header" aria-label="Cabecera principal">
+  <div class="aripa-header-inner">
+    <a class="aripa-logo" href="/" aria-label="Aripa — inicio"><img src="/assets/aripa-logo.png" alt="Aripa" width="80" height="24"></a>
+    <button class="aripa-menu-toggle" type="button" id="navigation-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span>Menú</span></button>
+    <nav class="aripa-navigation" id="primary-navigation" aria-label="Navegación principal">
+      <a href="/servicios">Servicios</a>
+<a href="/casos/">Casos</a>
+<a href="/recursos">Insights</a>
+<a href="/sobre-aripa">Sobre Aripa</a>
+      <a class="cta-core btn-lavender aripa-nav-cta" href="/#contacto" data-contact-link>Solicitar análisis</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main-content" tabindex="-1" class="pymes-landing">
+  <section class="pymes-hero" id="hero-section" data-track-section="hero">
+    <div class="pymes-wrap">
+      <nav class="pymes-breadcrumb" aria-label="Ruta de navegación"><ol><li><a href="/">Aripa</a></li><li aria-hidden="true">/</li><li><a href="/servicios">Servicios</a></li></ol></nav>
+      <div class="pymes-hero-grid">
+        <div>
+          <p class="pymes-kicker">Consultoría SEO y GEO para pequeñas y medianas empresas</p>
+          <h1>Que encuentren tu negocio en buscadores y respuestas con IA.</h1>
+          <p class="pymes-lead">Revisamos si tu web responde a las búsquedas de tus futuros clientes, si explica bien lo que vendes y qué señales de visibilidad podemos medir. Empieza por descubrir qué cambiar y por qué.</p>
+          <div class="pymes-actions"><button type="button" class="cta-core btn-lavender" onclick="openContactModal('seo_geo')">Solicitar análisis</button><a class="pymes-secondary" href="#alcance-seo-geo">Ver qué incluye</a></div>
+          <p class="pymes-note">Acordamos alcance, calendario y presupuesto antes de empezar. Sin posiciones ni citas garantizadas.</p>
+        </div>
+        <aside class="pymes-map" aria-label="Tres etapas de la visibilidad digital">
+          <p class="pymes-map-eyebrow">De la pregunta a una oportunidad real</p>
+          <ol>
+            <li><span>01</span><div><h2>Descubrirte</h2><p>Que tu oferta se pueda encontrar en búsquedas relevantes.</p></div></li>
+            <li><span>02</span><div><h2>Entenderte</h2><p>Que personas y herramientas puedan comprender qué haces, dónde y para quién.</p></div></li>
+            <li><span>03</span><div><h2>Comprobarlo</h2><p>Contrastar visibilidad, citas observadas y consultas sin confundirlas.</p></div></li>
+          </ol>
+          <small>Esquema de trabajo, no una predicción de resultados.</small>
+        </aside>
+      </div>
+    </div>
+  </section>
+  <section class="pymes-section" id="alcance-seo-geo" data-track-section="services">
+    <div class="pymes-wrap">
+      <p class="phase1-eyebrow">Diagnóstico SEO y GEO</p>
+      <h2 class="pymes-heading">Qué vamos a revisar y qué recibirás.</h2>
+      <p class="pymes-intro">Acotamos la revisión a las páginas y servicios que más importan a tu negocio. El diagnóstico puede contratarse por separado, sin obligación de implementar los cambios con Aripa.</p>
+      <div class="pymes-services">
+        <article class="pymes-card"><span class="pymes-card-index">01 · ACCESO</span><h3>Fundamentos técnicos</h3><p>Comprobamos descubrimiento, rastreo, indexabilidad, enlaces internos y la identificación de entidades que describen tu negocio. Si hay un obstáculo técnico, lo documentamos y priorizamos.</p><a class="phase1-link" href="/datos-estructurados-pymes">Guía de datos estructurados</a></article>
+        <article class="pymes-card"><span class="pymes-card-index">02 · INTENCIÓN</span><h3>Contenido que responde a una necesidad</h3><p>Revisamos consultas e intención de búsqueda, páginas de servicios, cobertura local cuando aplica y si tu oferta responde a dudas reales de contratación.</p><a class="phase1-link" href="/seo-local-pymes-servicios">Guía para negocios locales</a></article>
+        <article class="pymes-card"><span class="pymes-card-index">03 · COMPRENSIÓN</span><h3>Visibilidad en respuestas de IA</h3><p>Evaluamos que el contenido público sea accesible, consistente y comprensible. Definimos un conjunto de preguntas representativas para observar si la marca y sus páginas aparecen citadas.</p><a class="phase1-link" href="/seo-busqueda-ia-paginas-servicio">Cómo preparar tus páginas</a></article>
+        <article class="pymes-card"><span class="pymes-card-index">04 · RESULTADOS</span><h3>Un plan que puedas ejecutar</h3><p>Recibes hallazgos documentados, prioridades técnicas y de contenido, las páginas o recorridos afectados y un plan de medición. La implementación se acuerda aparte.</p><a class="phase1-link" href="/servicios#ofertas">Ver nuestras formas de trabajar</a></article>
+      </div>
+    </div>
+  </section>
+  <section class="pymes-section pymes-soft" id="medicion-seo-geo" data-track-section="process"><div class="pymes-wrap">
+    <p class="phase1-eyebrow">Un ejemplo de medición</p><h2 class="pymes-heading">No confundimos aparecer con conseguir clientes.</h2><p class="pymes-intro">Para una pyme de instalaciones, por ejemplo, podríamos observar consultas sobre el servicio, su zona de actuación y la elección de proveedor. Se acuerdan preguntas y condiciones de revisión antes de comparar periodos.</p>
+    <ol class="pymes-method">
+      <li><span>01</span><h3>Visibilidad orgánica</h3><p>Consultas, impresiones, clics y páginas de entrada en Search Console, si tenemos acceso autorizado.</p></li>
+      <li><span>02</span><h3>Respuestas con IA</h3><p>Repetimos preguntas observables y registramos presencia, citas y URLs de referencia. Los resultados pueden variar.</p></li>
+      <li><span>03</span><h3>Oportunidades reales</h3><p>Origen de visitas y consultas confirmadas cuando existe medición fiable. Diferenciamos intención, tráfico y contacto.</p></li>
+    </ol>
+    <p class="pymes-case-more">Las menciones observadas no son un volumen de búsquedas ni una garantía de recomendación. Los datos se interpretan con sus límites.</p>
+  </div></section>
+  <section class="pymes-section" id="metodo-seo-geo" data-track-section="offers"><div class="pymes-wrap">
+    <p class="phase1-eyebrow">Cómo trabajamos</p><h2 class="pymes-heading">Primero entender. Después, mejorar.</h2>
+    <ol class="pymes-method">
+      <li><span>01</span><h3>Diagnóstico</h3><p>Revisión de la web y de la información disponible, hipótesis y hoja de ruta priorizada.</p></li>
+      <li><span>02</span><h3>Implementación acordada</h3><p>Si encaja, trabajamos un conjunto concreto de páginas, contenido o ajustes técnicos con un presupuesto definido para ese alcance.</p></li>
+      <li><span>03</span><h3>Seguimiento opcional</h3><p>Revisamos las señales acordadas y decidimos contigo si hay otra mejora que merezca la pena.</p></li>
+    </ol>
+  </div></section>
+  <section class="pymes-section pymes-soft" id="faq-seo-geo" data-track-section="faq"><div class="pymes-wrap pymes-faq">
+    <div><p class="phase1-eyebrow">Preguntas frecuentes</p><h2 class="pymes-heading">Antes de contratar.</h2><p>SEO y GEO comparten principios, pero no prometemos apariciones ni resultados que no podamos medir.</p></div>
+    <div class="aripa-faq-list"><details><summary>¿Qué diferencia hay entre SEO y GEO?</summary><p>SEO ayuda a que tu web pueda descubrirse y resultar relevante en buscadores. GEO analiza y mejora cómo se comprende y puede citarse tu contenido en respuestas generadas con IA. Comparten fundamentos y no son garantías de aparición.</p></details>
+<details><summary>¿Es imprescindible tener llms.txt o contenidos en Markdown?</summary><p>No. Google explica que estos formatos no son necesarios para aparecer en sus respuestas generativas. Pueden facilitar el acceso de herramientas compatibles, pero no sustituyen una web indexable, clara y fiable.</p></details>
+<details><summary>¿Garantizáis salir en ChatGPT, Gemini o Google?</summary><p>No. Las respuestas y resultados cambian según la consulta, el contexto y el sistema. Acordamos cómo observar la evolución, no una posición ni un número fijo de citas o clientes.</p></details>
+<details><summary>¿Qué necesito para iniciar el diagnóstico?</summary><p>Tu web, información pública sobre tus servicios y el público al que quieres llegar. Si tienes Search Console o analítica y decides compartir acceso autorizado, podremos contrastar las señales con datos reales.</p></details>
+<details><summary>¿El diagnóstico incluye los cambios?</summary><p>La revisión y la hoja de ruta son un trabajo independiente. Si quieres que apliquemos mejoras, definimos una fase de implementación concreta y su presupuesto antes de empezar.</p></details>
+<details><summary>¿Cuánto cuesta y cuándo se ven resultados?</summary><p>Depende del alcance, la demanda, la situación de tu web y la competencia. Acordamos presupuesto y calendario antes de iniciar el trabajo y revisamos la evolución con criterios claros, sin prometer plazos de posicionamiento.</p></details></div>
+  </div></section>
+  <section class="pymes-section" id="recursos-seo-geo" data-track-section="featured_insights"><div class="pymes-wrap">
+    <p class="phase1-eyebrow">Insights para pymes</p><h2 class="pymes-heading">Entender la búsqueda antes de cambiar tu web.</h2>
+    <div class="editorial-links"><a href="/geo-vs-seo"><span>Fundamentos</span><strong>SEO y GEO: visibilidad en la búsqueda con IA</strong><em>Por qué el SEO sigue siendo la base.</em></a><a href="/arquitectura-contenidos-seo-geo"><span>Contenido</span><strong>Arquitectura de contenidos para SEO y GEO</strong><em>Organizar preguntas y páginas con criterio.</em></a><a href="/marketing-digital-para-pymes"><span>Marketing digital</span><strong>Marketing digital para pymes</strong><em>Conectar la búsqueda con una web que ayuda a convertir.</em></a></div>
+    <p class="pymes-case-more">Referencia: <a class="phase1-link" href="https://developers.google.com/search/docs/appearance/ai-features">Google Search Central, funciones de búsqueda con IA y tu web</a>.</p>
+  </div></section>
+  <section class="phase1-section phase1-cta px-6 md:px-12" id="contacto" data-track-section="final_cta">
+    <h2 class="phase1-title">Hablemos de dónde te necesitan encontrar.</h2><p>Cuéntanos qué servicios ofreces, a quién quieres llegar y cuál es tu web. Si podemos ayudarte, te propondremos un alcance concreto antes de empezar.</p>
+    <button type="button" class="cta-core btn-lavender" onclick="openContactModal('seo_geo')">Solicitar análisis</button>
+  </section>
+</main>
+
+<!-- FOOTER -->
+<footer class="bg-[#061542] text-[#fcf9f8] pt-12 md:pt-24 pb-20 px-6 md:px-12 border-t border-white/5">
+<nav class="aripa-footer-nav" aria-label="Explorar Aripa"><a href="/servicios">Servicios</a><a href="/casos/">Casos</a><a href="/recursos">Insights</a><a href="/sobre-aripa">Sobre Aripa</a></nav>
+  <div class="max-w-[1440px] mx-auto flex flex-col items-center gap-8 md:gap-12 text-center">
+    <a href="/" class="flex items-center gap-2 md:gap-3 group" aria-label="Aripa - Ir al inicio">
+      <img alt="aripa" class="h-8 md:h-10 w-auto object-contain" src="./assets/aripa-logo.png" width="106" height="32" loading="eager" fetchpriority="high"/>
+    </a>
+    <nav class="flex flex-wrap justify-center gap-6 md:gap-10">
+      <a class="text-white/60 hover:text-white transition-colors text-xs md:text-sm font-medium" href="/politica-cookies">Política de cookies</a>
+      <a class="text-white/60 hover:text-white transition-colors text-xs md:text-sm font-medium" href="/politica-privacidad">Privacidad</a>
+      <a class="text-white/60 hover:text-white transition-colors text-xs md:text-sm font-medium" href="/aviso-legal">Aviso legal</a>
+    </nav>
+    <div class="max-w-md text-white/60 text-[10px] uppercase tracking-widest leading-relaxed mt-4">
+      Consultoría digital para crear mejores webs, ganar visibilidad y convertir más oportunidades.
+    </div>
+    <div class="flex items-center gap-4">
+      <a href="https://www.linkedin.com/company/aripa/" target="_blank" rel="noopener noreferrer" class="group transition-transform hover:scale-110" aria-label="LinkedIn de aripa">
+        <svg class="h-6 w-6 group-hover:opacity-80 transition-opacity" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+          <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+        </svg>
+      </a>
+    </div>
+    <p class="text-white/60 text-[10px] font-body max-w-xs md:max-w-lg leading-relaxed uppercase tracking-widest">
+      © 2026 Aripa Consulting.
+    </p>
+  </div>
+</footer>
+
+<!-- BOTTOM BARS -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-center items-center px-6 py-3 bg-[#061542]/90 backdrop-blur-2xl shadow-[0_-8px_30px_rgba(0,0,0,0.12)] rounded-t-3xl border-t border-white/5 md:hidden" id="mobile-bottom-nav" style="padding-bottom: max(12px, env(safe-area-inset-bottom))">
+  <button type="button" class="cta-core w-full text-white py-4 px-6 rounded-xl btn-after border border-white/20 active:scale-95 transition-transform flex items-center justify-center gap-3" onclick="openContactModal()">
+    <svg class="icon-svg" viewBox="0 -960 960 960"><path d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-188.5-11.5Q280-423 280-440t11.5-28.5Q303-480 320-480t28.5 11.5Q360-457 360-440t-11.5 28.5Q337-400 320-400t-28.5-11.5ZM640-400q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-188.5-11.5Q280-263 280-280t11.5-28.5Q303-320 320-320t28.5 11.5Q360-297 360-280t-11.5 28.5Q337-240 320-240t-28.5-11.5ZM640-240q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z"/></svg> SOLICITAR ANÁLISIS
+  </button>
+</nav>
+
+<div class="fixed bottom-0 left-0 right-0 z-40 hidden md:flex bg-white/80 backdrop-blur-xl border-t border-secondary/10 shadow-[0_-10px_30px_rgba(0,0,0,0.05)] px-6 md:px-12 py-4 items-center justify-between" id="sticky-bottom-bar">
+  <div class="flex flex-col">
+    <span class="text-primary font-bold font-headline text-sm tracking-tight flex items-center gap-2"><svg class="icon-svg text-secondary text-lg" viewBox="0 -960 960 960"><path d="M120-160q-33 0-56.5-23.5T40-240q0-33 23.5-56.5T120-320h10.5q4.5 0 9.5 2l182-182q-2-5-2-9.5V-520q0-33 23.5-56.5T400-600q33 0 56.5 23.5T480-520q0 2-2 20l102 102q5-2 9.5-2h21q4.5 0 9.5 2l142-142q-2-5-2-9.5V-560q0-33 23.5-56.5T840-640q33 0 56.5 23.5T920-560q0 33-23.5 56.5T840-480h-10.5q-4.5 0-9.5-2L678-340q2 5 2 9.5v10.5q0 33-23.5 56.5T600-240q-33 0-56.5-23.5T520-320v-10.5q0-4.5 2-9.5L420-442q-5 2-9.5 2H400q-2 0-20-2L198-260q2 5 2 9.5v10.5q0 33-23.5 56.5T120-160Zm40-401-25-54-54-25 54-25 25-54 25 54 54 25-54 25-25 54Zm440-39-38-82-82-38 82-38 38-82 38 82 82 38-82 38-38 82Z"/></svg> Cuéntanos qué necesitas</span>
+    <span class="text-[11px] font-normal text-on-surface-variant ml-7">Cuéntanos qué necesitas. Revisaremos tu solicitud y te responderemos.</span>
+  </div>
+  <button type="button" onclick="openContactModal()" class="cta-core btn-after text-white px-8 py-3 rounded-xl shadow-xl flex items-center justify-center gap-2">
+    <svg class="icon-svg text-lg" viewBox="0 -960 960 960"><path d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Zm280 240q-17 0-28.5-11.5T440-440q0-17 11.5-28.5T480-480q17 0 28.5 11.5T520-440q0 17-11.5 28.5T480-400Zm-188.5-11.5Q280-423 280-440t11.5-28.5Q303-480 320-480t28.5 11.5Q360-457 360-440t-11.5 28.5Q337-400 320-400t-28.5-11.5ZM640-400q-17 0-28.5-11.5T600-440q0-17 11.5-28.5T640-480q17 0 28.5 11.5T680-440q0 17-11.5 28.5T640-400ZM480-240q-17 0-28.5-11.5T440-280q0-17 11.5-28.5T480-320q17 0 28.5 11.5T520-280q0 17-11.5 28.5T480-240Zm-188.5-11.5Q280-263 280-280t11.5-28.5Q303-320 320-320t28.5 11.5Q360-297 360-280t-11.5 28.5Q337-240 320-240t-28.5-11.5ZM640-240q-17 0-28.5-11.5T600-280q0-17 11.5-28.5T640-320q17 0 28.5 11.5T680-280q0 17-11.5 28.5T640-240Z"/></svg> SOLICITAR ANÁLISIS
+  </button>
+</div>
+
+<!-- MODALS -->
+<div class="modal-overlay" id="contact-modal" data-track-section="contact" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+  <div class="modal-panel p-8 md:p-12">
+    <div class="flex justify-between items-start gap-4 mb-8">
+      <h2 class="text-2xl md:text-4xl font-extrabold font-headline text-primary" id="modal-title">Hablemos</h2>
+      <button class="flex-shrink-0 text-primary/40 hover:text-primary transition-colors" onclick="closeModal('contact-modal')" aria-label="Cerrar"><svg class="icon-svg text-3xl" style="width:1.875rem;height:1.875rem;" viewBox="0 -960 960 960"><path d="m256-200-56-56 224-224-224-224 56-56 224 224 224-224 56 56-224 224 224 224-56 56-224-224-224 224Z"/></svg></button>
+    </div>
+    <div class="mb-10"><p class="text-on-surface-variant text-base leading-relaxed">Explica qué quieres resolver. Revisaremos tu solicitud y te propondremos el siguiente paso.</p></div>
+    <form class="phase1-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+  <div class="contact-row">
+    <div class="form-field"><label class="form-label" for="name">Nombre *</label><input class="form-input" id="name" name="name" type="text" autocomplete="name" placeholder="Tu nombre" required></div>
+    <div class="form-field"><label class="form-label" for="email">Email *</label><input class="form-input" id="email" name="email" type="email" autocomplete="email" placeholder="tu@email.com" required></div>
+  </div>
+  <div class="form-field"><label class="form-label" for="website">Web <span>(si ya tienes una)</span></label><input class="form-input" id="website" name="website" type="url" placeholder="https://tuweb.com" autocomplete="url" inputmode="url"></div>
+  <div class="form-field"><label class="form-label" for="problem">¿Qué quieres mejorar? *</label><select class="form-input" id="problem" name="problem" required><option value="" disabled selected>Elige una opción</option><option value="web_nueva">Crear una web</option><option value="trafico_poca_conversion">Más contactos o ventas</option><option value="landings_campanas">Mejorar campañas o páginas</option><option value="formularios_funnel">Reducir abandonos</option><option value="medicion">Entender mis datos</option><option value="seo_geo">Aparecer en buscadores</option><option value="automatizacion">Automatizar tareas</option><option value="priorizacion">Saber qué mejorar primero</option><option value="otro">Otro</option></select></div>
+  <div class="form-field"><label class="form-label" for="message">¿Qué está ocurriendo? *</label><textarea class="form-input" id="message" name="message" placeholder="Describe brevemente qué observas y qué habéis probado" maxlength="3000" required></textarea></div>
+  <div class="form-field"><label class="form-label" for="phone">Teléfono <span>(opcional)</span></label><input class="form-input" id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Si prefieres que te llame"></div>
+  <select id="service" name="service" hidden aria-hidden="true" tabindex="-1"><option value="general">Consulta general</option><option value="cro">CRO y Conversión</option><option value="ux">UX/UI de Negocio</option><option value="analitica">Analítica y Medición</option><option value="growth">Growth y Experimentación</option><option value="seo_geo">SEO, GEO y Contenido</option><option value="landings">Landings y Activos Web</option><option value="automatizacion">Automatización</option><option value="servicios_complementarios">Servicios B2B / Soporte</option></select>
+  <p class="contact-help">Revisaremos tu solicitud y te recomendaremos un siguiente paso. Si hay encaje, propondremos una conversación. <a href="/politica-privacidad">Consulta la política de privacidad</a>.</p>
+  <p class="form-error" role="alert" tabindex="-1" hidden>No se ha podido enviar la solicitud. Tus datos siguen aquí para que puedas intentarlo de nuevo. También puedes escribir a <a href="mailto:hola@aripa.es">hola@aripa.es</a>.</p>
+  <button type="submit" class="cta-core bg-primary text-white rounded-xl px-8 py-4 disabled:opacity-50" id="submit-btn">Enviar solicitud</button>
+</form>
+  </div>
+</div>
+
+<div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true" aria-labelledby="success-modal-title" aria-describedby="success-modal-description">
+  <div class="modal-panel p-10 md:p-16 text-center">
+    <div class="bg-secondary/10 rounded-2xl flex items-center justify-center mx-auto mb-8 w-full max-w-[200px]" style="height: 56px; min-height: 56px;"><svg class="icon-svg text-secondary text-3xl" style="fill: currentColor;" viewBox="0 -960 960 960"><path d="m424-296 282-282-56-56-226 226-114-114-56 56 170 170Zm56 216q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg></div>
+    <h2 id="success-modal-title" class="text-3xl font-extrabold font-headline text-primary mb-4">¡Solicitud recibida!</h2>
+    <p id="success-modal-description" class="text-on-surface-variant text-base md:text-lg leading-relaxed mb-10">Hemos recibido tu solicitud. Tras revisarla, te responderemos con el siguiente paso.<span class="block mt-4 text-sm opacity-70">Si no encuentras la respuesta, revisa tu bandeja de <strong>correo no deseado (spam)</strong>.</span></p>
+    <button type="button" class="btn-submit w-full max-w-[220px] mx-auto px-8" onclick="closeModal('success-modal')">ENTENDIDO</button>
+  </div>
+</div>
+
+<script>
+(function () {
+  window.openContactModal = (serviceValue) => {
+    const modal = document.getElementById('contact-modal');
+    if (serviceValue) { const select = modal.querySelector('select[name="service"]'); if (select) select.value = serviceValue; }
+    modal.classList.add('active'); document.body.classList.add('modal-open');
+  };
+  window.closeModal = (id) => {
+    const m = document.getElementById(id); if (m) m.classList.remove('active');
+    document.body.classList.remove('modal-open');
+  };
+
+  const updateShellUI = () => {
+    const h = document.getElementById('site-header');
+    const s = document.getElementById('sticky-bottom-bar');
+    const scrollY = window.scrollY;
+    h?.classList.toggle('is-sticky', scrollY > 20);
+    document.body.classList.toggle('scrolled', scrollY > 150);
+    s?.classList.toggle('visible', window.innerWidth >= 768 && scrollY > 600);
+  };
+  window.addEventListener('scroll', updateShellUI, { passive: true });
+  updateShellUI();
+
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => { if (entry.isIntersecting) entry.target.classList.add('reveal-visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal-ready').forEach(el => { el.classList.add('reveal-hidden'); revealObserver.observe(el); });
+
+
+
+
+
+  // High-Priority Universal Text Enforcement
+  (function() {
+    const targetText = 'Utilizamos herramientas de análisis para entender cómo interactúas con nuestra consultoría y mejorar tu experiencia. ¿Nos das tu consentimiento?';
+    const enforceText = () => {
+      const paragraphs = document.querySelectorAll('#klaro p, #id-cookie-notice p');
+      paragraphs.forEach(p => { if (p.innerText.includes('¿Podríamos habilitar') || p.innerText.includes('Hola!')) { if (p.innerText !== targetText) p.innerText = targetText; } });
+      const allBtns = document.querySelectorAll('#klaro .cm-btn, #id-cookie-notice .cm-btn, #klaro .cm-link, #id-cookie-notice .cm-link');
+      allBtns.forEach(btn => {
+        const txt = btn.innerText;
+        if (txt.includes('Descartar todas') || txt.includes('Rechazar todas') || txt === 'Descartar') { if (btn.innerText !== 'Rechazar') btn.innerText = 'Rechazar'; }
+        else if (txt.includes('Aceptar seleccionadas') || txt.includes('Aceptar seleccionados') || txt.includes('Guardar')) { if (btn.innerText !== 'Guardar') btn.innerText = 'Guardar'; }
+        else if (txt.includes('Aceptar todas') || txt.includes('De acuerdo') || txt === 'Aceptar') { if (btn.innerText !== 'Aceptar') btn.innerText = 'Aceptar'; }
+        else if (txt.includes('Quiero elegir') || txt.includes('Configurar')) { if (btn.innerText !== 'Configurar') btn.innerText = 'Configurar'; }
+      });
+    };
+    const observer = new MutationObserver(enforceText);
+    observer.observe(document.documentElement, { childList: true, subtree: true });
+    setTimeout(enforceText, 200);
+  })();
+})();
+
+</script>
+
+<script src="/assets/js/consent-analytics.js" defer></script>
+<script src="/analytics/sectionTracking.js" defer></script>
+<script src="/assets/js/aripa-analytics.js?v=20261227-1" defer></script>
+<script src="/assets/js/site-shell.js?v=20261003" defer></script>
+</body>
+</html>
