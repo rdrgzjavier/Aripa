@@ -19,6 +19,7 @@ const SCRIPT=/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\
 const ENTITY={'amp':'&','lt':'<','gt':'>','quot':'"','apos':"'",'nbsp':' ','aacute':'á','eacute':'é','iacute':'í','oacute':'ó','uacute':'ú','Aacute':'Á','Eacute':'É','Iacute':'Í','Oacute':'Ó','Uacute':'Ú','ntilde':'ñ','Ntilde':'Ñ','uuml':'ü','Uuml':'Ü','iexcl':'¡','iquest':'¿','mdash':'—','ndash':'–','hellip':'…','copy':'©','rsquo':'’','lsquo':'‘','rdquo':'”','ldquo':'“'};
 function decode(value){return String(value||'').replace(/&(#x[0-9a-f]+|#\d+|[A-Za-z]+);/gi,(all,key)=>{if(key[0]==='#'){let p=key[1].toLowerCase()==='x'?parseInt(key.slice(2),16):parseInt(key.slice(1),10);return p>0&&p<=0x10ffff?String.fromCodePoint(p):all;}return ENTITY[key]??all;});}
 const tidy=s=>s.replace(/[ \t\r\n]+/g,' ').trim();
+const inlineText=s=>tidy(s.replace(/(?:^|\n)\s*#{1,6}\s+([^\n]+)\n*/g,' $1: ').replace(/:\s*$/,''));
 const attr=(s,k)=>{let v=s.match(new RegExp('\\b'+k+'\\s*=\\s*(?:"([^"]*)"|\\x27([^\\x27]*)\\x27|([^\\s>]+))','i'));return v?decode(v[1]??v[2]??v[3]):'';};
 function absolute(h,canonical){
   h=decode(h).trim(); if(!h)return '';if(/^https?:\/\//i.test(h))return h.replace(/ /g,'%20');
@@ -67,7 +68,7 @@ function render(n,canonical){
   if(/^h[1-6]$/.test(tag))return '\n\n'+'#'.repeat(Number(tag[1]))+' '+tidy(c())+'\n\n';
   if(tag==='summary')return '\n\n**'+tidy(c())+'**\n\n';
   if(tag==='a'){
-    const label=tidy(c()).replace(/\[/g,'\\[').replace(/\]/g,'\\]'), link=absolute(attr(attrs,'href'),canonical);return label&&link?'['+label+']('+link.replace(/\)/g,'%29')+')':label;
+    const raw=c(), label=inlineText(raw).replace(/\[/g,'\\[').replace(/\]/g,'\\]'), link=absolute(attr(attrs,'href'),canonical);const rendered=label&&link?'['+label+']('+link.replace(/\)/g,'%29')+')':label;return /(?:^|\n)\s*#{1,6}\s/.test(raw)?'\n\n'+rendered+'\n\n':rendered;
   }
   if(tag==='button'){const label=tidy(c());return label&&/solicitar análisis|hablemos|contact/i.test(label)?'['+label+']('+ORIGIN+'/#contacto)':'';}
   if(tag==='br')return ' ';
@@ -77,7 +78,7 @@ function render(n,canonical){
   if(tag==='code')return '\x60'+tidy(c()).replace(/\x60/g,"'")+'\x60';
   if(tag==='blockquote')return '\n\n> '+tidy(c())+'\n\n';
   if(tag==='img')return attr(attrs,'alt')?'\n\nImagen: '+attr(attrs,'alt')+'\n\n':'';
-  if(tag==='li')return '\n- '+tidy(c())+'\n';
+  if(tag==='li')return '\n- '+inlineText(c())+'\n';
   if(tag==='ul'||tag==='ol')return '\n'+c().trim()+'\n';
   if(tag==='table'){
     const rows=[]; function visit(a){if(typeof a==='string')return;if(a.tag==='tr'){let cells=a.children.filter(x=>typeof x!=='string'&&['td','th'].includes(x.tag));if(cells.length)rows.push(cells.map(x=>tidy(render(x,canonical)).replace(/\|/g,'\\|')));}else a.children.forEach(visit);}
@@ -87,7 +88,7 @@ function render(n,canonical){
   return c();
 }
 function toMarkdown(main,canonical){
-  const body=render(parseMarkup(main),canonical).replace(/[ \t]+\n/g,'\n').replace(/\n[ \t]+/g,'\n').replace(/\n{3,}/g,'\n\n').trim();
+  const body=render(parseMarkup(main),canonical).replace(/[ \t]+\n/g,'\n').replace(/\n[ \t]+/g,'\n').replace(/\)\[/g,') [').replace(/\n{3,}/g,'\n\n').trim();
   if(!body||!/^\s*# /m.test(body))throw Error('No public H1 in '+canonical);
   return 'Fuente HTML canónica: '+canonical+'\n\n'+body+'\n';
 }

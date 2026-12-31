@@ -50,4 +50,4 @@ Cada proyecto tiene un contexto distinto
 
 Cuéntanos qué ofreces y qué necesitas resolver. Valoraremos el siguiente paso contigo.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Ver todos los casos](https://aripa.es/casos/)
+[Solicitar análisis](https://aripa.es/#contacto) [Ver todos los casos](https://aripa.es/casos/)

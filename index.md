@@ -2,17 +2,17 @@ Fuente HTML canónica: https://aripa.es/
 
 Consultoría digital para pymes
 
-# Más oportunidades para tu negocio.
+# Tu web, más cerca de conseguir clientes.
 
-Creamos y mejoramos webs que ayudan a vender. También trabajamos la visibilidad en buscadores, la conversión y los procesos que consumen tiempo a tu equipo.
+Si te cuesta aparecer en las búsquedas, convertir visitas en consultas o gestionar cada oportunidad, podemos ayudarte a resolverlo. Empezamos por el problema que más importa a tu negocio.
 
 [Solicitar análisis](https://aripa.es/#contacto) [Ver servicios](https://aripa.es/servicios)
 
-Tu negocio, primero
+El primer paso
 
-Una web útil para quienes te buscan y para tu equipo.
+Un diagnóstico concreto, no un paquete de servicios.
 
-Cuéntanos qué quieres conseguir. Podemos ayudarte a crear una web, mejorar la que ya tienes o resolver un obstáculo concreto de captación.
+Cuéntanos tu objetivo. Si encaja, acordamos qué página o recorrido revisar, qué recibirás y el presupuesto antes de empezar. No contratas nada al solicitarlo.
 
 El problema
 
@@ -26,11 +26,17 @@ Encontramos dónde se pierde esa oportunidad y te ayudamos a mejorarlo.
 
 Formas de trabajar
 
-## Lo que podemos mejorar.
+## Lo que necesita tu negocio, primero.
 
-Desde una web nueva hasta una página que no convierte: elegimos el trabajo según lo que necesita tu negocio.
+Elige el problema que reconoces. No hace falta contratar todos los servicios ni saber qué técnica necesitas.
 
-[### Diagnóstico de conversión Descubrir por qué las visitas no se convierten en consultas o ventas.](https://aripa.es/servicios#diagnostico-conversion) [### Creación y mejora de webs Crear una web que explique tu oferta y facilite el contacto, o mejorar la actual.](https://aripa.es/servicios#optimizacion-landing) [### Auditoría de medición Saber qué canales, páginas y acciones aportan oportunidades reales.](https://aripa.es/servicios#auditoria-medicion) [### Sprint de optimización Aplicar mejoras concretas y comprobar qué cambia en el negocio.](https://aripa.es/servicios#sprint-optimizacion)
+[Que te encuentren: Mejorar la visibilidad de tus servicios en Google y búsquedas con IA.](https://aripa.es/seo-geo-para-pymes)
+
+[Que más personas contacten: Detectar qué frena las consultas y mejorar la oferta, el formulario o el recorrido.](https://aripa.es/servicios#diagnostico-conversion)
+
+[Que tu web explique mejor lo que vendes: Crear una página o una web clara que facilite la decisión y el contacto.](https://aripa.es/servicios#optimizacion-landing)
+
+[Que sepas qué funciona: Medir las oportunidades reales y descubrir qué canales o cambios merecen recursos.](https://aripa.es/servicios#auditoria-medicion)
 
 Trabajo documentado
 
@@ -50,18 +56,18 @@ Auditamos el nuevo site de SHIFTA, aún en desarrollo, desde el rendimiento, el 
 
 Nuestro método
 
-## De una necesidad a una mejora.
+## Un problema concreto. Una forma clara de avanzar.
 
-No proponemos cambiarlo todo. Nos centramos en lo que puede facilitar más consultas, mejores ventas o menos trabajo manual.
+No proponemos cambiarlo todo. Empieza por saber qué merece la pena mejorar y decide después si quieres aplicar los cambios con nosotros.
 
-- 01 ### Entender el negocio Qué ofreces, a quién quieres llegar y qué está fallando hoy.
+- 01 Diagnóstico acotado: Revisamos una página o un recorrido acordado, con los datos disponibles. Recibes hallazgos, prioridades y una hoja de ruta.
 
-- 02 ### Encontrar el freno Qué dificulta que una visita se convierta en contacto o venta.
+- 02 Sprint de mejora: Si tiene sentido y lo acuerdas, implementamos una intervención concreta. Revisamos qué cambia con criterios de medición acordados.
 
-- 03 ### Elegir la mejora Qué cambio tiene sentido abordar primero con tus recursos.
+- 03 Seguimiento opcional: Revisamos señales y nuevas oportunidades si necesitas continuar. No es obligatorio contratarlo para empezar.
 
-- 04 ### Ponerla en marcha Aplicarla y comprobar si ayuda a cumplir el objetivo.
-[Explorar las formas de trabajar](https://aripa.es/servicios)
+- 04 Decisión informada: Antes de cada trabajo acordamos alcance, entregables, calendario y presupuesto. Si no hace falta otra fase, te lo decimos.
+[Ver qué incluye el diagnóstico](https://aripa.es/servicios#diagnostico-conversion)
 
 Para quién encaja
 
@@ -75,7 +81,7 @@ Si tu negocio depende de que te encuentren, te entiendan y te contacten, tu pres
 
 ¿Necesitas una web, más visibilidad, mejores contactos o menos tareas repetitivas? Podemos empezar con un proyecto nuevo o mejorar los activos que ya utilizas.
 
-El alcance se adapta al objetivo y a la capacidad de tu negocio.
+El alcance se adapta al objetivo y a la capacidad de tu negocio. Si buscas resultados garantizados sin poder revisar el punto de partida o aplicar mejoras, no es la forma de trabajo que te recomendamos.
 
 Principios de optimización
 
@@ -83,13 +89,13 @@ Principios de optimización
 
 Cada cambio debe responder a una necesidad del negocio y facilitar la vida al cliente o al equipo.
 
-- ### Sin rediseños innecesarios Una oferta más clara o un formulario más sencillo pueden ser más útiles que rehacer toda la web.
+- Sin rediseños innecesarios: Una oferta más clara o un formulario más sencillo pueden ser más útiles que rehacer toda la web.
 
-- ### Probar mejoras con criterio Cuando hay suficientes visitas y datos fiables, podemos comparar opciones. Si no, aplicamos otras formas de evaluar la mejora.
+- Probar mejoras con criterio: Cuando hay suficientes visitas y datos fiables, podemos comparar opciones. Si no, aplicamos otras formas de evaluar la mejora.
 
-- ### Datos que sirven para actuar Saber cuántas visitas llegan importa menos que entender cuáles acaban en una consulta o venta.
+- Datos que sirven para actuar: Saber cuántas visitas llegan importa menos que entender cuáles acaban en una consulta o venta.
 
-- ### Recomendaciones claras Te explicamos qué cambiaríamos, por qué y qué esperamos mejorar.
+- Recomendaciones claras: Te explicamos qué cambiaríamos, por qué y qué esperamos mejorar.
 
 Insights
 
@@ -99,7 +105,7 @@ Artículos sobre webs que convierten, visibilidad SEO, comportamiento y datos qu
 
 [Explorar todos los Insights](https://aripa.es/recursos)
 
-[Crecimiento y visibilidad**Automatizar consultas sin perder el trato humano***Qué tareas puedes agilizar sin perder una revisión personal de cada oportunidad.*](https://aripa.es/automatizar-consultas-pymes)[CRO y conversión**¿Poco tráfico para un test A/B? Cómo mejorar igual***Formas de detectar y corregir problemas sin esperar a tener miles de visitas.*](https://aripa.es/experimentar-poco-trafico)[Crecimiento y visibilidad**SEO para búsquedas con IA: prepara tus páginas de servicio***Qué debe explicar tu oferta para ayudar a quien busca y quiere contratar.*](https://aripa.es/seo-busqueda-ia-paginas-servicio)
+[Crecimiento y visibilidad**Automatizar consultas sin perder el trato humano***Qué tareas puedes agilizar sin perder una revisión personal de cada oportunidad.*](https://aripa.es/automatizar-consultas-pymes) [CRO y conversión**¿Poco tráfico para un test A/B? Cómo mejorar igual***Formas de detectar y corregir problemas sin esperar a tener miles de visitas.*](https://aripa.es/experimentar-poco-trafico) [Crecimiento y visibilidad**SEO para búsquedas con IA: prepara tus páginas de servicio***Qué debe explicar tu oferta para ayudar a quien busca y quiere contratar.*](https://aripa.es/seo-busqueda-ia-paginas-servicio)
 
 Antes de empezar
 
@@ -111,7 +117,7 @@ Para crear una web nueva, no. Si quieres mejorar una existente, las visitas ayud
 
 **¿Qué ocurre después de solicitar una revisión?**
 
-Revisaremos tu solicitud y te propondremos un siguiente paso. Si tu proyecto encaja, hablaremos para concretar el trabajo.
+Revisamos tu solicitud y valoramos si podemos ayudarte. Si hay encaje, te proponemos un alcance, entregables, calendario y presupuesto. Solicitar información no supone contratar el trabajo.
 
 **¿Implementáis las mejoras o solo entregáis recomendaciones?**
 
@@ -127,10 +133,18 @@ No siempre. A veces basta con aclarar la oferta, ordenar una página o simplific
 
 **¿Cuánto dura un diagnóstico?**
 
-Depende de la web y de los datos disponibles. Tras revisar tu caso, te propondremos un trabajo y un plazo concretos.
+Depende de la web y de los datos disponibles. Definimos el recorrido que se revisará, lo que recibirás y un calendario concreto antes de empezar.
+
+**¿Puedo quedarme solo con el diagnóstico?**
+
+Sí. Recibes los hallazgos y las prioridades acordadas para poder decidir qué cambios aplicar, por tu cuenta o con ayuda de Aripa.
+
+**¿Cuánto cuesta?**
+
+El presupuesto depende del problema y del alcance. Antes de empezar te explicamos qué trabajo incluye la propuesta y cuánto cuesta; no tienes que contratar todas las fases.
 
 ## Hablemos de lo que necesitas mejorar.
 
-Cuéntanos qué quieres conseguir y comparte tu web. Revisaremos tu solicitud y te propondremos un siguiente paso si podemos ayudarte.
+Cuéntanos qué quieres conseguir y comparte tu web si ya existe. Revisaremos si el proyecto encaja y, antes de contratar, recibirás una propuesta de alcance, entregables, calendario y presupuesto.
 
 [Solicitar análisis](https://aripa.es/#contacto)

@@ -1,8 +1,8 @@
 Fuente HTML canónica: https://aripa.es/servicios
 
-# Soluciones para crecer online.
+# Mejora lo que hoy frena tu negocio.
 
-Creamos y mejoramos webs, trabajamos tu visibilidad en buscadores y simplificamos procesos digitales para que tu negocio capte y atienda mejor.
+Empieza por una necesidad concreta: que te encuentren, que más visitas se conviertan en oportunidades o que sepas qué está funcionando. Elegimos el trabajo y acordamos su alcance contigo.
 
 [Solicitar análisis](https://aripa.es/#contacto)
 
@@ -12,7 +12,7 @@ Qué podemos mejorar
 
 Tu web, tus campañas y tus datos deben ayudarte a conseguir clientes. Estas son las capacidades que combinamos para resolver el problema concreto, sin obligarte a contratarlo todo.
 
-[Conoce nuestro enfoque de marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes).
+[Conoce nuestro enfoque de marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes). Si tu problema es que no te encuentran, [explora el diagnóstico de visibilidad SEO y GEO](https://aripa.es/seo-geo-para-pymes).
 
 [CRO y conversión](https://aripa.es/servicios#cro) [UX y comportamiento](https://aripa.es/servicios#ux) [Analítica y medición](https://aripa.es/servicios#analytics) [Growth y experimentación](https://aripa.es/servicios#growth)
 
@@ -130,17 +130,19 @@ Elegir el método según evidencia, volumen y capacidad de ejecución.
 
 Formas de trabajar
 
-## Cómo podemos ayudarte.
+## Elige el trabajo adecuado.
 
-Puedes empezar por una necesidad concreta. Te proponemos un alcance claro antes de comenzar.
+Empieza por diagnosticar un problema o por un proyecto acotado si ya sabes qué necesitas. Acordamos alcance, entregables, calendario y presupuesto antes de comenzar.
 
 ### Diagnóstico de conversión
 
 Para webs que reciben visitas, pero generan menos contactos o ventas de los esperados.
 
-**Qué revisamos:** oferta, recorrido, páginas clave, formularios y datos disponibles.
+**Alcance:** una página o un recorrido acordado; revisamos la oferta, los pasos clave, el formulario y los datos disponibles.
 
-**Qué recibirás:** problemas detectados, prioridades y una hoja de ruta para actuar.
+**Qué recibirás:** hallazgos documentados, una lista priorizada de mejoras, cómo medirlas y una hoja de ruta para decidir qué aplicar.
+
+**Qué no incluye:** la implementación o una auditoría de toda la web, salvo que se acuerde en la propuesta.
 
 **Duración orientativa:** 2–3 semanas para un recorrido concreto.
 
@@ -174,9 +176,11 @@ Para saber de dónde llegan los contactos y qué ocurre antes de convertir.
 
 Para aplicar una mejora concreta y comprobar qué aporta al negocio.
 
-**Qué hacemos:** acordar un problema, ejecutar los cambios y revisar las señales disponibles.
+**Qué hacemos:** acordamos una hipótesis y un cambio acotado, implementamos las mejoras incluidas en la propuesta y revisamos las señales disponibles.
 
-**Qué recibirás:** una intervención aplicada y una recomendación clara sobre el siguiente paso.
+**Qué recibirás:** una intervención aplicada, lo aprendido con los datos disponibles y una recomendación clara sobre el siguiente paso. Un test A/B solo si hay condiciones para medirlo.
+
+**Seguimiento opcional:** si necesitas revisar resultados o priorizar nuevas mejoras, acordamos una fase independiente.
 
 **Duración orientativa:** 3–5 semanas, según el cambio y el volumen disponible.
 
@@ -188,11 +192,11 @@ Nuestro método
 
 Cuéntanos qué quieres conseguir. Concretamos el trabajo, lo ponemos en marcha según el alcance acordado y revisamos los resultados contigo.
 
-- 01 / Diagnóstico ### Entender tu necesidad Qué quieres conseguir y qué está impidiendo avanzar.
+- 01 / Diagnóstico Entender y priorizar: Revisar el activo acordado, identificar el freno y entregar una hoja de ruta para decidir.
 
-- 02 / Priorización ### Acordar el trabajo Qué haremos, qué recibirás y qué recursos harán falta.
+- 02 / Sprint Acordar y aplicar: Si encaja, definir una mejora, el alcance y la forma de evaluarla. Implementarla según lo acordado.
 
-- 03 / Acción ### Aplicar y revisar Poner en marcha los cambios y comprobar si ayudan al negocio.
+- 03 / Seguimiento opcional Aprender y decidir: Revisar resultados con los datos disponibles. Acordar otra fase solo si aporta valor.
 
 ### Cuándo encaja
 
@@ -214,7 +218,7 @@ Captación y comprensión
 
 ### SEO y contenido
 
-Mejoramos páginas y contenidos para responder a búsquedas relevantes y facilitar que las personas entiendan tus servicios. También tenemos en cuenta cómo se presenta esa información en las experiencias de búsqueda con IA, sin prometer apariciones. [Guía de SEO local para pymes de servicios](https://aripa.es/seo-local-pymes-servicios).
+Mejoramos páginas y contenidos para responder a búsquedas relevantes y facilitar que las personas entiendan tus servicios. También revisamos las condiciones que ayudan a que la información pueda comprenderse en experiencias de búsqueda con IA, sin prometer apariciones. [Ver alcance, entregables y medición de SEO y GEO](https://aripa.es/seo-geo-para-pymes).
 
 Tiempo para tu equipo
 
@@ -234,11 +238,11 @@ Tras revisar el activo y la medición, proponemos el alcance y el calendario. El
 
 **¿Qué se entrega al finalizar?**
 
-Un resumen claro de lo que frena los resultados, mejoras recomendadas y un orden para ponerlas en marcha.
+En el diagnóstico, hallazgos documentados, prioridades, criterios de medición y una hoja de ruta. En un sprint, los cambios acordados y una revisión de las señales disponibles.
 
 **¿Cómo se mide si mejora la conversión?**
 
-Acordamos qué acción queremos mejorar, como una consulta o una venta, y comprobamos los datos antes y después del cambio.
+Acordamos qué acción queremos mejorar, como una consulta o una venta, y revisamos los datos disponibles. Si el volumen lo permite, comparamos alternativas con un experimento; un cambio antes y después no demuestra por sí solo causalidad.
 
 **¿Qué pasa si la medición no es fiable?**
 
@@ -247,3 +251,15 @@ Primero corregimos lo que impide confiar en los datos. Así las decisiones poste
 **¿Se puede empezar por una sola página?**
 
 Sí. Si la fricción está concentrada en una landing o un formulario, podemos acotar el trabajo a ese activo y evaluar lo aprendido.
+
+**¿El diagnóstico incluye la implementación?**
+
+No por defecto. El diagnóstico se puede contratar por separado. Si quieres aplicar los cambios con Aripa, acordamos el alcance de una fase de implementación antes de comenzar.
+
+**¿Tengo que contratar seguimiento o una cuota mensual?**
+
+No. El seguimiento es opcional; lo proponemos cuando aporta valor y acordamos sus condiciones por separado.
+
+**¿Cómo se calcula el precio?**
+
+Tras conocer tu necesidad, proponemos un alcance, entregables, calendario y presupuesto. El precio depende del trabajo concreto. Solicitar información no supone contratar.

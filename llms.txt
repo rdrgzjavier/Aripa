@@ -4,6 +4,7 @@
 - [Home de Aripa](https://aripa.es/)
 - [Servicios de optimización digital](https://aripa.es/servicios)
 - [Marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes): SEO y GEO, creación y mejora de webs, conversión y medición para captar oportunidades.
+- [Consultoría SEO y GEO para pymes](https://aripa.es/seo-geo-para-pymes): diagnóstico de visibilidad orgánica y en respuestas de IA, prioridades técnicas y de contenido y plan de medición.
 - [Insights](https://aripa.es/recursos)
 - [Casos y experiencia](https://aripa.es/casos/)
 - [Caso: Mamás de Cielo y Tierra](https://aripa.es/casos/mamas-de-cielo-y-tierra/)
@@ -113,3 +114,4 @@ Combina diseño, contenido, UX, analítica y optimización de conversión. La ex
 - [Marketing digital para pymes | Aripa](https://aripa.es/marketing-digital-para-pymes.md): equivalente de https://aripa.es/marketing-digital-para-pymes
 - [¿Por qué mi web convierte peor en móvil? Guía GA4 | Aripa](https://aripa.es/conversion-movil-vs-escritorio-ga4.md): equivalente de https://aripa.es/conversion-movil-vs-escritorio-ga4
 - [Cómo conseguir reseñas de Google auténticas para tu pyme | Aripa](https://aripa.es/conseguir-resenas-google-pymes.md): equivalente de https://aripa.es/conseguir-resenas-google-pymes
+- [SEO y GEO para pymes | Aripa](https://aripa.es/seo-geo-para-pymes.md): equivalente de https://aripa.es/seo-geo-para-pymes

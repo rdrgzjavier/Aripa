@@ -52,4 +52,4 @@ Tu contexto es el punto de partida
 
 Comparte la URL y el problema que quieres resolver. Valoraremos si una auditoría puede ayudarte a priorizar.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Ver todos los casos](https://aripa.es/casos/)
+[Solicitar análisis](https://aripa.es/#contacto) [Ver todos los casos](https://aripa.es/casos/)

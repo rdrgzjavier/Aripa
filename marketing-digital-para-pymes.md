@@ -6,17 +6,17 @@ Consultoría digital para pequeñas y medianas empresas
 
 Te ayudamos a que te encuentren, entiendan tu oferta y den el paso de contactarte. Combinamos SEO, web, conversión y medición para centrar tus recursos en lo que importa a tu negocio.
 
-[Solicitar análisis](https://aripa.es/marketing-digital-para-pymes#contacto)[Ver cómo te ayudamos](https://aripa.es/marketing-digital-para-pymes#soluciones-pymes)
+[Solicitar análisis](https://aripa.es/marketing-digital-para-pymes#contacto) [Ver cómo te ayudamos](https://aripa.es/marketing-digital-para-pymes#soluciones-pymes)
 
 Un proyecto nuevo o una mejora concreta. Definimos el alcance contigo.
 
 De la búsqueda a la oportunidad
 
-- 01 ## Que te encuentren Visibilidad en Google y buscadores con IA.
+- 01 Que te encuentren: Visibilidad en Google y buscadores con IA.
 
-- 02 ## Que te elijan Una web clara, útil y fácil de contactar.
+- 02 Que te elijan: Una web clara, útil y fácil de contactar.
 
-- 03 ## Que puedas medirlo Consultas reales, calidad y próximos pasos.
+- 03 Que puedas medirlo: Consultas reales, calidad y próximos pasos.
 Esquema de trabajo, no una previsión de resultados.
 
 Servicios de marketing digital para pymes
@@ -31,7 +31,7 @@ No todas las pymes necesitan una agencia generalista ni un paquete de servicios.
 
 Mejoramos la estructura y el contenido de tu web para búsquedas relevantes, incluido el SEO local y las experiencias de búsqueda con IA.
 
-[Ver servicios de SEO y GEO](https://aripa.es/servicios#capacidades-complementarias)
+[Ver servicios de SEO y GEO](https://aripa.es/seo-geo-para-pymes)
 
 02 · WEB
 
@@ -63,11 +63,11 @@ Cómo trabajamos
 
 Si tienes recursos limitados, lo importante no es hacer más acciones, sino saber cuáles tienen sentido para tu negocio.
 
-- 01 ### Entendemos tu situación Qué ofreces, a quién, cómo llegan tus clientes y qué quieres mejorar.
+- 01 Entendemos tu situación: Qué ofreces, a quién, cómo llegan tus clientes y qué quieres mejorar.
 
-- 02 ### Priorizamos Revisamos la web y los datos disponibles. Proponemos acciones, alcance y calendario.
+- 02 Priorizamos: Revisamos la web y los datos disponibles. Proponemos acciones, alcance y calendario.
 
-- 03 ### Aplicamos y medimos Según lo acordado, implementamos mejoras y comprobamos qué ocurre con los indicadores de negocio.
+- 03 Aplicamos y medimos: Según lo acordado, implementamos mejoras y comprobamos qué ocurre con los indicadores de negocio.
 
 Experiencia documentada
 
@@ -117,7 +117,7 @@ Insights para pymes
 
 ## Empieza por entender qué funciona.
 
-[Crecimiento**Growth marketing para pymes***Prioriza acciones para crecer con método y medición.*](https://aripa.es/growth-marketing-pymes)[Visibilidad**SEO local para pymes de servicios***Ayuda a quienes buscan tus servicios cerca de ellos.*](https://aripa.es/seo-local-pymes-servicios)[Conversión**Formulario de contacto para pymes***Reduce fricciones y mide solicitudes reales.*](https://aripa.es/formulario-contacto-pymes)
+[Crecimiento**Growth marketing para pymes***Prioriza acciones para crecer con método y medición.*](https://aripa.es/growth-marketing-pymes) [Visibilidad**SEO local para pymes de servicios***Ayuda a quienes buscan tus servicios cerca de ellos.*](https://aripa.es/seo-local-pymes-servicios) [Conversión**Formulario de contacto para pymes***Reduce fricciones y mide solicitudes reales.*](https://aripa.es/formulario-contacto-pymes)
 
 ## Hablemos de tu próximo paso.
 

@@ -44,6 +44,6 @@ HABLEMOS DE TU PROYECTO
 
 Cuéntanos qué quieres mejorar. Revisaremos tu solicitud y te propondremos un siguiente paso si podemos ayudarte.
 
-[Ver SEO y contenido](https://aripa.es/servicios#capacidades-complementarias)
+[Ver SEO y contenido](https://aripa.es/seo-geo-para-pymes)
 
 [Solicitar análisis](https://aripa.es/#contacto)

@@ -7,17 +7,17 @@ Fuente HTML canónica: https://aripa.es/
 
 Consultoría digital para pymes
 
-# Más oportunidades para tu negocio.
+# Tu web, más cerca de conseguir clientes.
 
-Creamos y mejoramos webs que ayudan a vender. También trabajamos la visibilidad en buscadores, la conversión y los procesos que consumen tiempo a tu equipo.
+Si te cuesta aparecer en las búsquedas, convertir visitas en consultas o gestionar cada oportunidad, podemos ayudarte a resolverlo. Empezamos por el problema que más importa a tu negocio.
 
 [Solicitar análisis](https://aripa.es/#contacto) [Ver servicios](https://aripa.es/servicios)
 
-Tu negocio, primero
+El primer paso
 
-Una web útil para quienes te buscan y para tu equipo.
+Un diagnóstico concreto, no un paquete de servicios.
 
-Cuéntanos qué quieres conseguir. Podemos ayudarte a crear una web, mejorar la que ya tienes o resolver un obstáculo concreto de captación.
+Cuéntanos tu objetivo. Si encaja, acordamos qué página o recorrido revisar, qué recibirás y el presupuesto antes de empezar. No contratas nada al solicitarlo.
 
 El problema
 
@@ -31,11 +31,17 @@ Encontramos dónde se pierde esa oportunidad y te ayudamos a mejorarlo.
 
 Formas de trabajar
 
-## Lo que podemos mejorar.
+## Lo que necesita tu negocio, primero.
 
-Desde una web nueva hasta una página que no convierte: elegimos el trabajo según lo que necesita tu negocio.
+Elige el problema que reconoces. No hace falta contratar todos los servicios ni saber qué técnica necesitas.
 
-[### Diagnóstico de conversión Descubrir por qué las visitas no se convierten en consultas o ventas.](https://aripa.es/servicios#diagnostico-conversion) [### Creación y mejora de webs Crear una web que explique tu oferta y facilite el contacto, o mejorar la actual.](https://aripa.es/servicios#optimizacion-landing) [### Auditoría de medición Saber qué canales, páginas y acciones aportan oportunidades reales.](https://aripa.es/servicios#auditoria-medicion) [### Sprint de optimización Aplicar mejoras concretas y comprobar qué cambia en el negocio.](https://aripa.es/servicios#sprint-optimizacion)
+[Que te encuentren: Mejorar la visibilidad de tus servicios en Google y búsquedas con IA.](https://aripa.es/seo-geo-para-pymes)
+
+[Que más personas contacten: Detectar qué frena las consultas y mejorar la oferta, el formulario o el recorrido.](https://aripa.es/servicios#diagnostico-conversion)
+
+[Que tu web explique mejor lo que vendes: Crear una página o una web clara que facilite la decisión y el contacto.](https://aripa.es/servicios#optimizacion-landing)
+
+[Que sepas qué funciona: Medir las oportunidades reales y descubrir qué canales o cambios merecen recursos.](https://aripa.es/servicios#auditoria-medicion)
 
 Trabajo documentado
 
@@ -55,18 +61,18 @@ Auditamos el nuevo site de SHIFTA, aún en desarrollo, desde el rendimiento, el 
 
 Nuestro método
 
-## De una necesidad a una mejora.
+## Un problema concreto. Una forma clara de avanzar.
 
-No proponemos cambiarlo todo. Nos centramos en lo que puede facilitar más consultas, mejores ventas o menos trabajo manual.
+No proponemos cambiarlo todo. Empieza por saber qué merece la pena mejorar y decide después si quieres aplicar los cambios con nosotros.
 
-- 01 ### Entender el negocio Qué ofreces, a quién quieres llegar y qué está fallando hoy.
+- 01 Diagnóstico acotado: Revisamos una página o un recorrido acordado, con los datos disponibles. Recibes hallazgos, prioridades y una hoja de ruta.
 
-- 02 ### Encontrar el freno Qué dificulta que una visita se convierta en contacto o venta.
+- 02 Sprint de mejora: Si tiene sentido y lo acuerdas, implementamos una intervención concreta. Revisamos qué cambia con criterios de medición acordados.
 
-- 03 ### Elegir la mejora Qué cambio tiene sentido abordar primero con tus recursos.
+- 03 Seguimiento opcional: Revisamos señales y nuevas oportunidades si necesitas continuar. No es obligatorio contratarlo para empezar.
 
-- 04 ### Ponerla en marcha Aplicarla y comprobar si ayuda a cumplir el objetivo.
-[Explorar las formas de trabajar](https://aripa.es/servicios)
+- 04 Decisión informada: Antes de cada trabajo acordamos alcance, entregables, calendario y presupuesto. Si no hace falta otra fase, te lo decimos.
+[Ver qué incluye el diagnóstico](https://aripa.es/servicios#diagnostico-conversion)
 
 Para quién encaja
 
@@ -80,7 +86,7 @@ Si tu negocio depende de que te encuentren, te entiendan y te contacten, tu pres
 
 ¿Necesitas una web, más visibilidad, mejores contactos o menos tareas repetitivas? Podemos empezar con un proyecto nuevo o mejorar los activos que ya utilizas.
 
-El alcance se adapta al objetivo y a la capacidad de tu negocio.
+El alcance se adapta al objetivo y a la capacidad de tu negocio. Si buscas resultados garantizados sin poder revisar el punto de partida o aplicar mejoras, no es la forma de trabajo que te recomendamos.
 
 Principios de optimización
 
@@ -88,13 +94,13 @@ Principios de optimización
 
 Cada cambio debe responder a una necesidad del negocio y facilitar la vida al cliente o al equipo.
 
-- ### Sin rediseños innecesarios Una oferta más clara o un formulario más sencillo pueden ser más útiles que rehacer toda la web.
+- Sin rediseños innecesarios: Una oferta más clara o un formulario más sencillo pueden ser más útiles que rehacer toda la web.
 
-- ### Probar mejoras con criterio Cuando hay suficientes visitas y datos fiables, podemos comparar opciones. Si no, aplicamos otras formas de evaluar la mejora.
+- Probar mejoras con criterio: Cuando hay suficientes visitas y datos fiables, podemos comparar opciones. Si no, aplicamos otras formas de evaluar la mejora.
 
-- ### Datos que sirven para actuar Saber cuántas visitas llegan importa menos que entender cuáles acaban en una consulta o venta.
+- Datos que sirven para actuar: Saber cuántas visitas llegan importa menos que entender cuáles acaban en una consulta o venta.
 
-- ### Recomendaciones claras Te explicamos qué cambiaríamos, por qué y qué esperamos mejorar.
+- Recomendaciones claras: Te explicamos qué cambiaríamos, por qué y qué esperamos mejorar.
 
 Insights
 
@@ -104,7 +110,7 @@ Artículos sobre webs que convierten, visibilidad SEO, comportamiento y datos qu
 
 [Explorar todos los Insights](https://aripa.es/recursos)
 
-[Crecimiento y visibilidad**Automatizar consultas sin perder el trato humano***Qué tareas puedes agilizar sin perder una revisión personal de cada oportunidad.*](https://aripa.es/automatizar-consultas-pymes)[CRO y conversión**¿Poco tráfico para un test A/B? Cómo mejorar igual***Formas de detectar y corregir problemas sin esperar a tener miles de visitas.*](https://aripa.es/experimentar-poco-trafico)[Crecimiento y visibilidad**SEO para búsquedas con IA: prepara tus páginas de servicio***Qué debe explicar tu oferta para ayudar a quien busca y quiere contratar.*](https://aripa.es/seo-busqueda-ia-paginas-servicio)
+[Crecimiento y visibilidad**Automatizar consultas sin perder el trato humano***Qué tareas puedes agilizar sin perder una revisión personal de cada oportunidad.*](https://aripa.es/automatizar-consultas-pymes) [CRO y conversión**¿Poco tráfico para un test A/B? Cómo mejorar igual***Formas de detectar y corregir problemas sin esperar a tener miles de visitas.*](https://aripa.es/experimentar-poco-trafico) [Crecimiento y visibilidad**SEO para búsquedas con IA: prepara tus páginas de servicio***Qué debe explicar tu oferta para ayudar a quien busca y quiere contratar.*](https://aripa.es/seo-busqueda-ia-paginas-servicio)
 
 Antes de empezar
 
@@ -116,7 +122,7 @@ Para crear una web nueva, no. Si quieres mejorar una existente, las visitas ayud
 
 **¿Qué ocurre después de solicitar una revisión?**
 
-Revisaremos tu solicitud y te propondremos un siguiente paso. Si tu proyecto encaja, hablaremos para concretar el trabajo.
+Revisamos tu solicitud y valoramos si podemos ayudarte. Si hay encaje, te proponemos un alcance, entregables, calendario y presupuesto. Solicitar información no supone contratar el trabajo.
 
 **¿Implementáis las mejoras o solo entregáis recomendaciones?**
 
@@ -132,11 +138,19 @@ No siempre. A veces basta con aclarar la oferta, ordenar una página o simplific
 
 **¿Cuánto dura un diagnóstico?**
 
-Depende de la web y de los datos disponibles. Tras revisar tu caso, te propondremos un trabajo y un plazo concretos.
+Depende de la web y de los datos disponibles. Definimos el recorrido que se revisará, lo que recibirás y un calendario concreto antes de empezar.
+
+**¿Puedo quedarme solo con el diagnóstico?**
+
+Sí. Recibes los hallazgos y las prioridades acordadas para poder decidir qué cambios aplicar, por tu cuenta o con ayuda de Aripa.
+
+**¿Cuánto cuesta?**
+
+El presupuesto depende del problema y del alcance. Antes de empezar te explicamos qué trabajo incluye la propuesta y cuánto cuesta; no tienes que contratar todas las fases.
 
 ## Hablemos de lo que necesitas mejorar.
 
-Cuéntanos qué quieres conseguir y comparte tu web. Revisaremos tu solicitud y te propondremos un siguiente paso si podemos ayudarte.
+Cuéntanos qué quieres conseguir y comparte tu web si ya existe. Revisaremos si el proyecto encaja y, antes de contratar, recibirás una propuesta de alcance, entregables, calendario y presupuesto.
 
 [Solicitar análisis](https://aripa.es/#contacto)
 
@@ -144,9 +158,9 @@ Cuéntanos qué quieres conseguir y comparte tu web. Revisaremos tu solicitud y 
 
 Fuente HTML canónica: https://aripa.es/servicios
 
-# Soluciones para crecer online.
+# Mejora lo que hoy frena tu negocio.
 
-Creamos y mejoramos webs, trabajamos tu visibilidad en buscadores y simplificamos procesos digitales para que tu negocio capte y atienda mejor.
+Empieza por una necesidad concreta: que te encuentren, que más visitas se conviertan en oportunidades o que sepas qué está funcionando. Elegimos el trabajo y acordamos su alcance contigo.
 
 [Solicitar análisis](https://aripa.es/#contacto)
 
@@ -156,7 +170,7 @@ Qué podemos mejorar
 
 Tu web, tus campañas y tus datos deben ayudarte a conseguir clientes. Estas son las capacidades que combinamos para resolver el problema concreto, sin obligarte a contratarlo todo.
 
-[Conoce nuestro enfoque de marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes).
+[Conoce nuestro enfoque de marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes). Si tu problema es que no te encuentran, [explora el diagnóstico de visibilidad SEO y GEO](https://aripa.es/seo-geo-para-pymes).
 
 [CRO y conversión](https://aripa.es/servicios#cro) [UX y comportamiento](https://aripa.es/servicios#ux) [Analítica y medición](https://aripa.es/servicios#analytics) [Growth y experimentación](https://aripa.es/servicios#growth)
 
@@ -274,17 +288,19 @@ Elegir el método según evidencia, volumen y capacidad de ejecución.
 
 Formas de trabajar
 
-## Cómo podemos ayudarte.
+## Elige el trabajo adecuado.
 
-Puedes empezar por una necesidad concreta. Te proponemos un alcance claro antes de comenzar.
+Empieza por diagnosticar un problema o por un proyecto acotado si ya sabes qué necesitas. Acordamos alcance, entregables, calendario y presupuesto antes de comenzar.
 
 ### Diagnóstico de conversión
 
 Para webs que reciben visitas, pero generan menos contactos o ventas de los esperados.
 
-**Qué revisamos:** oferta, recorrido, páginas clave, formularios y datos disponibles.
+**Alcance:** una página o un recorrido acordado; revisamos la oferta, los pasos clave, el formulario y los datos disponibles.
 
-**Qué recibirás:** problemas detectados, prioridades y una hoja de ruta para actuar.
+**Qué recibirás:** hallazgos documentados, una lista priorizada de mejoras, cómo medirlas y una hoja de ruta para decidir qué aplicar.
+
+**Qué no incluye:** la implementación o una auditoría de toda la web, salvo que se acuerde en la propuesta.
 
 **Duración orientativa:** 2–3 semanas para un recorrido concreto.
 
@@ -318,9 +334,11 @@ Para saber de dónde llegan los contactos y qué ocurre antes de convertir.
 
 Para aplicar una mejora concreta y comprobar qué aporta al negocio.
 
-**Qué hacemos:** acordar un problema, ejecutar los cambios y revisar las señales disponibles.
+**Qué hacemos:** acordamos una hipótesis y un cambio acotado, implementamos las mejoras incluidas en la propuesta y revisamos las señales disponibles.
 
-**Qué recibirás:** una intervención aplicada y una recomendación clara sobre el siguiente paso.
+**Qué recibirás:** una intervención aplicada, lo aprendido con los datos disponibles y una recomendación clara sobre el siguiente paso. Un test A/B solo si hay condiciones para medirlo.
+
+**Seguimiento opcional:** si necesitas revisar resultados o priorizar nuevas mejoras, acordamos una fase independiente.
 
 **Duración orientativa:** 3–5 semanas, según el cambio y el volumen disponible.
 
@@ -332,11 +350,11 @@ Nuestro método
 
 Cuéntanos qué quieres conseguir. Concretamos el trabajo, lo ponemos en marcha según el alcance acordado y revisamos los resultados contigo.
 
-- 01 / Diagnóstico ### Entender tu necesidad Qué quieres conseguir y qué está impidiendo avanzar.
+- 01 / Diagnóstico Entender y priorizar: Revisar el activo acordado, identificar el freno y entregar una hoja de ruta para decidir.
 
-- 02 / Priorización ### Acordar el trabajo Qué haremos, qué recibirás y qué recursos harán falta.
+- 02 / Sprint Acordar y aplicar: Si encaja, definir una mejora, el alcance y la forma de evaluarla. Implementarla según lo acordado.
 
-- 03 / Acción ### Aplicar y revisar Poner en marcha los cambios y comprobar si ayudan al negocio.
+- 03 / Seguimiento opcional Aprender y decidir: Revisar resultados con los datos disponibles. Acordar otra fase solo si aporta valor.
 
 ### Cuándo encaja
 
@@ -358,7 +376,7 @@ Captación y comprensión
 
 ### SEO y contenido
 
-Mejoramos páginas y contenidos para responder a búsquedas relevantes y facilitar que las personas entiendan tus servicios. También tenemos en cuenta cómo se presenta esa información en las experiencias de búsqueda con IA, sin prometer apariciones. [Guía de SEO local para pymes de servicios](https://aripa.es/seo-local-pymes-servicios).
+Mejoramos páginas y contenidos para responder a búsquedas relevantes y facilitar que las personas entiendan tus servicios. También revisamos las condiciones que ayudan a que la información pueda comprenderse en experiencias de búsqueda con IA, sin prometer apariciones. [Ver alcance, entregables y medición de SEO y GEO](https://aripa.es/seo-geo-para-pymes).
 
 Tiempo para tu equipo
 
@@ -378,11 +396,11 @@ Tras revisar el activo y la medición, proponemos el alcance y el calendario. El
 
 **¿Qué se entrega al finalizar?**
 
-Un resumen claro de lo que frena los resultados, mejoras recomendadas y un orden para ponerlas en marcha.
+En el diagnóstico, hallazgos documentados, prioridades, criterios de medición y una hoja de ruta. En un sprint, los cambios acordados y una revisión de las señales disponibles.
 
 **¿Cómo se mide si mejora la conversión?**
 
-Acordamos qué acción queremos mejorar, como una consulta o una venta, y comprobamos los datos antes y después del cambio.
+Acordamos qué acción queremos mejorar, como una consulta o una venta, y revisamos los datos disponibles. Si el volumen lo permite, comparamos alternativas con un experimento; un cambio antes y después no demuestra por sí solo causalidad.
 
 **¿Qué pasa si la medición no es fiable?**
 
@@ -391,6 +409,18 @@ Primero corregimos lo que impide confiar en los datos. Así las decisiones poste
 **¿Se puede empezar por una sola página?**
 
 Sí. Si la fricción está concentrada en una landing o un formulario, podemos acotar el trabajo a ese activo y evaluar lo aprendido.
+
+**¿El diagnóstico incluye la implementación?**
+
+No por defecto. El diagnóstico se puede contratar por separado. Si quieres aplicar los cambios con Aripa, acordamos el alcance de una fase de implementación antes de comenzar.
+
+**¿Tengo que contratar seguimiento o una cuota mensual?**
+
+No. El seguimiento es opcional; lo proponemos cuando aporta valor y acordamos sus condiciones por separado.
+
+**¿Cómo se calcula el precio?**
+
+Tras conocer tu necesidad, proponemos un alcance, entregables, calendario y presupuesto. El precio depende del trabajo concreto. Solicitar información no supone contratar.
 
 ---
 
@@ -448,7 +478,7 @@ Tu contexto es el punto de partida
 
 Comparte la URL y el problema que quieres resolver. Valoraremos si una auditoría puede ayudarte a priorizar.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Ver todos los casos](https://aripa.es/casos/)
+[Solicitar análisis](https://aripa.es/#contacto) [Ver todos los casos](https://aripa.es/casos/)
 
 ---
 
@@ -504,7 +534,7 @@ Cada proyecto tiene un contexto distinto
 
 Cuéntanos qué ofreces y qué necesitas resolver. Valoraremos el siguiente paso contigo.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Ver todos los casos](https://aripa.es/casos/)
+[Solicitar análisis](https://aripa.es/#contacto) [Ver todos los casos](https://aripa.es/casos/)
 
 ---
 
@@ -530,7 +560,23 @@ Páginas y campañas que convierten visitas en contactos útiles.
 
 [Ver cómo trabajamos](https://aripa.es/servicios#cro)
 
-[Diciembre 20266 min lectura ### ¿Por qué mi web convierte peor en móvil que en ordenador? Compara móvil y ordenador en GA4, detecta dónde se pierden las consultas y prioriza cambios de UX que puedas comprobar. LEER ARTÍCULO](https://aripa.es/conversion-movil-vs-escritorio-ga4) [Diciembre 20263 min lectura ### Qué debe decir tu web después de enviar un formulario de contacto Qué mostrar tras recibir una solicitud: un mensaje claro, un plazo realista y qué hacer si el envío falla. Con ejemplos y una lista de pruebas. LEER ARTÍCULO](https://aripa.es/confirmacion-formulario-contacto) [Diciembre 20265 min lectura ### ¿Formulario de contacto o reserva online? Qué conviene a tu negocio Decide si te conviene un formulario, una reserva online o ambos. Compara fricción, capacidad y contactos útiles antes de cambiar tu web. LEER ARTÍCULO](https://aripa.es/formulario-o-reserva-online-pymes) [Diciembre 20264 min lectura ### ¿Pongo precios en mi web si cada presupuesto es distinto? Aprende cuándo mostrar un precio fijo, un «desde» o un rango en tu web de servicios, con ejemplos que ayudan al cliente a decidir. LEER ARTÍCULO](https://aripa.es/precios-orientativos-web-servicios) [Diciembre 20264 min lectura ### Formulario de contacto para pymes: qué pedir y qué quitar Diseña un formulario de contacto que pida solo lo necesario, funcione en móvil y mida solicitudes reales sin perder calidad. LEER ARTÍCULO](https://aripa.es/formulario-contacto-pymes) [Octubre 20262 min lectura ### ¿Poco tráfico para un test A/B? Cómo mejorar igual Alternativas útiles para mejorar una web de pyme cuando las visitas no permiten comparar dos versiones con fiabilidad. LEER ARTÍCULO](https://aripa.es/experimentar-poco-trafico) [Mayo 2026 1 min lectura ### Landing pages para pymes: de visitas a clientes Qué necesita una página de campaña para explicar bien la oferta y facilitar el contacto. LEER ARTÍCULO](https://aripa.es/landing-pages-pymes) [Octubre 2026 1 min lectura ### Auditoría web para pymes: por qué no llegan contactos Cuándo revisar tu web, qué problemas buscar y cómo pasar de la revisión a una mejora útil. LEER ARTÍCULO](https://aripa.es/auditoria-web-pymes) [Mayo 2026 1 min lectura ### Captación de leads B2B para pymes Cómo conseguir consultas que encajen mejor y evitar que el equipo comercial pierda tiempo. LEER ARTÍCULO](https://aripa.es/captacion-leads-b2b-pymes)
+[Diciembre 20266 min lectura ¿Por qué mi web convierte peor en móvil que en ordenador?: Compara móvil y ordenador en GA4, detecta dónde se pierden las consultas y prioriza cambios de UX que puedas comprobar. LEER ARTÍCULO](https://aripa.es/conversion-movil-vs-escritorio-ga4)
+
+[Diciembre 20263 min lectura Qué debe decir tu web después de enviar un formulario de contacto: Qué mostrar tras recibir una solicitud: un mensaje claro, un plazo realista y qué hacer si el envío falla. Con ejemplos y una lista de pruebas. LEER ARTÍCULO](https://aripa.es/confirmacion-formulario-contacto)
+
+[Diciembre 20265 min lectura ¿Formulario de contacto o reserva online? Qué conviene a tu negocio: Decide si te conviene un formulario, una reserva online o ambos. Compara fricción, capacidad y contactos útiles antes de cambiar tu web. LEER ARTÍCULO](https://aripa.es/formulario-o-reserva-online-pymes)
+
+[Diciembre 20264 min lectura ¿Pongo precios en mi web si cada presupuesto es distinto?: Aprende cuándo mostrar un precio fijo, un «desde» o un rango en tu web de servicios, con ejemplos que ayudan al cliente a decidir. LEER ARTÍCULO](https://aripa.es/precios-orientativos-web-servicios)
+
+[Diciembre 20264 min lectura Formulario de contacto para pymes: qué pedir y qué quitar: Diseña un formulario de contacto que pida solo lo necesario, funcione en móvil y mida solicitudes reales sin perder calidad. LEER ARTÍCULO](https://aripa.es/formulario-contacto-pymes)
+
+[Octubre 20262 min lectura ¿Poco tráfico para un test A/B? Cómo mejorar igual: Alternativas útiles para mejorar una web de pyme cuando las visitas no permiten comparar dos versiones con fiabilidad. LEER ARTÍCULO](https://aripa.es/experimentar-poco-trafico)
+
+[Mayo 2026 1 min lectura Landing pages para pymes: de visitas a clientes: Qué necesita una página de campaña para explicar bien la oferta y facilitar el contacto. LEER ARTÍCULO](https://aripa.es/landing-pages-pymes)
+
+[Octubre 2026 1 min lectura Auditoría web para pymes: por qué no llegan contactos: Cuándo revisar tu web, qué problemas buscar y cómo pasar de la revisión a una mejora útil. LEER ARTÍCULO](https://aripa.es/auditoria-web-pymes)
+
+[Mayo 2026 1 min lectura Captación de leads B2B para pymes: Cómo conseguir consultas que encajen mejor y evitar que el equipo comercial pierda tiempo. LEER ARTÍCULO](https://aripa.es/captacion-leads-b2b-pymes)
 
 ## UX y comportamiento
 
@@ -538,7 +584,17 @@ Hacer que tu oferta sea fácil de entender y de contratar.
 
 [Ver cómo trabajamos](https://aripa.es/servicios#ux)
 
-[Octubre 20263 min lectura ### Accesibilidad web para pymes: una web más fácil de usar Mejoras que hacen más fácil entender, navegar y contactar desde cualquier dispositivo. LEER ARTÍCULO](https://aripa.es/accesibilidad-web-pymes) [Octubre 20263 min lectura ### LCP y velocidad web: cuando lo importante tarda demasiado Cómo detectar si la página tarda en mostrar lo que una persona necesita para decidir. LEER ARTÍCULO](https://aripa.es/lcp-web-pymes) [Octubre 20262 min lectura ### INP en móvil: cuando tu web tarda en responder Cómo detectar botones, menús y formularios lentos en móvil y decidir qué corregir antes de perder consultas. LEER ARTÍCULO](https://aripa.es/inp-web-movil-conversion) [Abril 2026 1 min lectura ### Comportamiento y conversión: menos dudas al decidir Por qué una persona interesada abandona y cómo hacer más fácil el siguiente paso. LEER ARTÍCULO](https://aripa.es/behavioral-economics-cro) [Mayo 2026 1 min lectura ### Arquitectura de contenidos para SEO y búsqueda con IA Organizar servicios y artículos para que los clientes encuentren respuestas y sepan cómo contactar. LEER ARTÍCULO](https://aripa.es/arquitectura-contenidos-seo-geo) [Mayo 2026 1 min lectura ### Una web visible que también convence Que te encuentren es el principio: la web debe explicar tu oferta y facilitar la consulta. LEER ARTÍCULO](https://aripa.es/web-posicionada-negocio)
+[Octubre 20263 min lectura Accesibilidad web para pymes: una web más fácil de usar: Mejoras que hacen más fácil entender, navegar y contactar desde cualquier dispositivo. LEER ARTÍCULO](https://aripa.es/accesibilidad-web-pymes)
+
+[Octubre 20263 min lectura LCP y velocidad web: cuando lo importante tarda demasiado: Cómo detectar si la página tarda en mostrar lo que una persona necesita para decidir. LEER ARTÍCULO](https://aripa.es/lcp-web-pymes)
+
+[Octubre 20262 min lectura INP en móvil: cuando tu web tarda en responder: Cómo detectar botones, menús y formularios lentos en móvil y decidir qué corregir antes de perder consultas. LEER ARTÍCULO](https://aripa.es/inp-web-movil-conversion)
+
+[Abril 2026 1 min lectura Comportamiento y conversión: menos dudas al decidir: Por qué una persona interesada abandona y cómo hacer más fácil el siguiente paso. LEER ARTÍCULO](https://aripa.es/behavioral-economics-cro)
+
+[Mayo 2026 1 min lectura Arquitectura de contenidos para SEO y búsqueda con IA: Organizar servicios y artículos para que los clientes encuentren respuestas y sepan cómo contactar. LEER ARTÍCULO](https://aripa.es/arquitectura-contenidos-seo-geo)
+
+[Mayo 2026 1 min lectura Una web visible que también convence: Que te encuentren es el principio: la web debe explicar tu oferta y facilitar la consulta. LEER ARTÍCULO](https://aripa.es/web-posicionada-negocio)
 
 ## Analítica y medición
 
@@ -546,7 +602,15 @@ Saber qué canales y páginas te aportan consultas reales.
 
 [Ver cómo trabajamos](https://aripa.es/servicios#analytics)
 
-[Diciembre 20264 min lectura ### Cómo medir las llamadas que genera tu web sin confundir clics con clientes Aprende a medir los clics en el teléfono de tu web con GA4 y a distinguirlos de las llamadas atendidas y las oportunidades reales. LEER ARTÍCULO](https://aripa.es/medir-llamadas-web-ga4) [Diciembre 20264 min lectura ### Cómo medir la calidad de los leads con GA4 y el CRM Conecta lo que mide GA4 con lo que valida tu CRM: solicitudes recibidas, contactos cualificados y límites de atribución. LEER ARTÍCULO](https://aripa.es/medir-calidad-leads-ga4-crm) [Octubre 20263 min lectura ### Search Console para pymes: qué revisar antes de cambiar tu web Qué páginas y búsquedas conviene revisar para tomar decisiones con datos de Google. LEER ARTÍCULO](https://aripa.es/search-console-pymes) [Octubre 20262 min lectura ### GA4 y consentimiento: por qué faltan contactos en tus informes Cómo revisar formularios, eventos y consentimiento cuando GA4 muestra menos leads que tu correo o CRM. LEER ARTÍCULO](https://aripa.es/ga4-consentimiento-leads) [Mayo 2026 1 min lectura ### Analítica web para pymes: datos que ayudan a vender Qué medir para saber qué canales traen clientes y dónde se pierden oportunidades. LEER ARTÍCULO](https://aripa.es/analitica-pymes-decisiones)
+[Diciembre 20264 min lectura Cómo medir las llamadas que genera tu web sin confundir clics con clientes: Aprende a medir los clics en el teléfono de tu web con GA4 y a distinguirlos de las llamadas atendidas y las oportunidades reales. LEER ARTÍCULO](https://aripa.es/medir-llamadas-web-ga4)
+
+[Diciembre 20264 min lectura Cómo medir la calidad de los leads con GA4 y el CRM: Conecta lo que mide GA4 con lo que valida tu CRM: solicitudes recibidas, contactos cualificados y límites de atribución. LEER ARTÍCULO](https://aripa.es/medir-calidad-leads-ga4-crm)
+
+[Octubre 20263 min lectura Search Console para pymes: qué revisar antes de cambiar tu web: Qué páginas y búsquedas conviene revisar para tomar decisiones con datos de Google. LEER ARTÍCULO](https://aripa.es/search-console-pymes)
+
+[Octubre 20262 min lectura GA4 y consentimiento: por qué faltan contactos en tus informes: Cómo revisar formularios, eventos y consentimiento cuando GA4 muestra menos leads que tu correo o CRM. LEER ARTÍCULO](https://aripa.es/ga4-consentimiento-leads)
+
+[Mayo 2026 1 min lectura Analítica web para pymes: datos que ayudan a vender: Qué medir para saber qué canales traen clientes y dónde se pierden oportunidades. LEER ARTÍCULO](https://aripa.es/analitica-pymes-decisiones)
 
 ## Crecimiento y visibilidad
 
@@ -554,7 +618,27 @@ Mejorar la captación con Growth, SEO y experimentos cuando hay datos suficiente
 
 [Ver cómo trabajamos](https://aripa.es/servicios#growth)
 
-[Diciembre 20266 min lectura ### ¿Cómo conseguir reseñas de Google sin ofrecer descuentos ni comprar opiniones? Aprende a solicitar reseñas auténticas, responder a las críticas y aprovechar las dudas de clientes para mejorar tu web. LEER ARTÍCULO](https://aripa.es/conseguir-resenas-google-pymes) [Diciembre 20263 min lectura ### Voy a rediseñar mi web: ¿qué hago para no perder posicionamiento? Qué URLs conservar al renovar tu web, cuándo usar redirecciones 301 y qué revisar antes y después de publicar. Con una tabla de ejemplo. LEER ARTÍCULO](https://aripa.es/redisenar-web-sin-perder-seo) [Diciembre 20266 min lectura ### ¿Una página web por cada localidad en la que trabajas? Cómo decidirlo Descubre cuándo crear una página específica para una sede o zona de servicio y cómo evitar páginas duplicadas que no ayudan al cliente. LEER ARTÍCULO](https://aripa.es/seo-local-paginas-por-localidad) [Octubre 20263 min lectura ### Perfil de Empresa en Google para pymes: una ficha útil Información local útil para que te encuentren, entiendan tu oferta y sepan cómo contactar. LEER ARTÍCULO](https://aripa.es/perfil-empresa-google-pymes) [Octubre 20263 min lectura ### Datos estructurados para pymes: dar contexto a Google Cómo ayudar a los buscadores a interpretar una página sin prometer resultados que no se pueden asegurar. LEER ARTÍCULO](https://aripa.es/datos-estructurados-pymes) [Octubre 20262 min lectura ### Automatizar consultas sin perder el trato humano Qué pasos de la captación conviene automatizar en una pyme y cuáles deben conservar una revisión humana. LEER ARTÍCULO](https://aripa.es/automatizar-consultas-pymes) [Octubre 20262 min lectura ### SEO para búsquedas con IA: prepara tus páginas de servicio Qué debe explicar una página de servicio para ayudar a quien busca, también cuando Google muestra respuestas con IA. LEER ARTÍCULO](https://aripa.es/seo-busqueda-ia-paginas-servicio) [Mayo 2026 1 min lectura ### Growth marketing para pymes: crecer con foco Elegir mejoras que el equipo pueda aplicar y comprobar qué aporta cada canal. LEER ARTÍCULO](https://aripa.es/growth-marketing-pymes) [Abril 2026 1 min lectura ### SEO y GEO: visibilidad en la búsqueda con IA Qué significa GEO, qué sigue aportando el SEO y qué no se puede prometer. LEER ARTÍCULO](https://aripa.es/geo-vs-seo) [Mayo 2026 1 min lectura ### Contenido SEO para pymes que buscan clientes Artículos y páginas de servicio que responden dudas reales y acercan al contacto. LEER ARTÍCULO](https://aripa.es/contenido-seo-pymes) [Mayo 2026 1 min lectura ### SEO local para pymes de servicios Cómo conectar búsquedas cercanas, páginas de servicio y vías de contacto. LEER ARTÍCULO](https://aripa.es/seo-local-pymes-servicios)
+[Diciembre 20266 min lectura ¿Cómo conseguir reseñas de Google sin ofrecer descuentos ni comprar opiniones?: Aprende a solicitar reseñas auténticas, responder a las críticas y aprovechar las dudas de clientes para mejorar tu web. LEER ARTÍCULO](https://aripa.es/conseguir-resenas-google-pymes)
+
+[Diciembre 20263 min lectura Voy a rediseñar mi web: ¿qué hago para no perder posicionamiento?: Qué URLs conservar al renovar tu web, cuándo usar redirecciones 301 y qué revisar antes y después de publicar. Con una tabla de ejemplo. LEER ARTÍCULO](https://aripa.es/redisenar-web-sin-perder-seo)
+
+[Diciembre 20266 min lectura ¿Una página web por cada localidad en la que trabajas? Cómo decidirlo: Descubre cuándo crear una página específica para una sede o zona de servicio y cómo evitar páginas duplicadas que no ayudan al cliente. LEER ARTÍCULO](https://aripa.es/seo-local-paginas-por-localidad)
+
+[Octubre 20263 min lectura Perfil de Empresa en Google para pymes: una ficha útil: Información local útil para que te encuentren, entiendan tu oferta y sepan cómo contactar. LEER ARTÍCULO](https://aripa.es/perfil-empresa-google-pymes)
+
+[Octubre 20263 min lectura Datos estructurados para pymes: dar contexto a Google: Cómo ayudar a los buscadores a interpretar una página sin prometer resultados que no se pueden asegurar. LEER ARTÍCULO](https://aripa.es/datos-estructurados-pymes)
+
+[Octubre 20262 min lectura Automatizar consultas sin perder el trato humano: Qué pasos de la captación conviene automatizar en una pyme y cuáles deben conservar una revisión humana. LEER ARTÍCULO](https://aripa.es/automatizar-consultas-pymes)
+
+[Octubre 20262 min lectura SEO para búsquedas con IA: prepara tus páginas de servicio: Qué debe explicar una página de servicio para ayudar a quien busca, también cuando Google muestra respuestas con IA. LEER ARTÍCULO](https://aripa.es/seo-busqueda-ia-paginas-servicio)
+
+[Mayo 2026 1 min lectura Growth marketing para pymes: crecer con foco: Elegir mejoras que el equipo pueda aplicar y comprobar qué aporta cada canal. LEER ARTÍCULO](https://aripa.es/growth-marketing-pymes)
+
+[Abril 2026 1 min lectura SEO y GEO: visibilidad en la búsqueda con IA: Qué significa GEO, qué sigue aportando el SEO y qué no se puede prometer. LEER ARTÍCULO](https://aripa.es/geo-vs-seo)
+
+[Mayo 2026 1 min lectura Contenido SEO para pymes que buscan clientes: Artículos y páginas de servicio que responden dudas reales y acercan al contacto. LEER ARTÍCULO](https://aripa.es/contenido-seo-pymes)
+
+[Mayo 2026 1 min lectura SEO local para pymes de servicios: Cómo conectar búsquedas cercanas, páginas de servicio y vías de contacto. LEER ARTÍCULO](https://aripa.es/seo-local-pymes-servicios)
 
 ---
 
@@ -590,7 +674,7 @@ HABLEMOS DE TU PROYECTO
 
 Cuéntanos qué quieres mejorar. Revisaremos tu solicitud y te propondremos un siguiente paso si podemos ayudarte.
 
-[Ver SEO, GEO y contenido](https://aripa.es/servicios#capacidades-complementarias)
+[Ver SEO, GEO y contenido](https://aripa.es/seo-geo-para-pymes)
 
 [Solicitar análisis](https://aripa.es/#contacto)
 
@@ -1036,7 +1120,7 @@ También ejerce la docencia en el Posgrado en Gestión de Producto Digital de Sh
 
 Esa mirada práctica guía nuestro trabajo: diagnosticar antes de proponer, medir antes de escalar y explicar cada decisión con claridad.
 
-[Trayectoria en LinkedIn](https://www.linkedin.com/in/jro1)[Casos y experiencia](https://aripa.es/casos/)
+[Trayectoria en LinkedIn](https://www.linkedin.com/in/jro1) [Casos y experiencia](https://aripa.es/casos/)
 
 Nuestro método
 
@@ -1044,11 +1128,11 @@ Nuestro método
 
 Acordamos contigo qué necesita tu negocio, qué trabajo tiene sentido y cómo se sabrá si ha ayudado.
 
-- 01 / Diagnosticar ### Entender el punto de partida Revisar tu oferta, tu web y las dificultades que encuentran tus clientes.
+- 01 / Diagnosticar Entender el punto de partida: Revisar tu oferta, tu web y las dificultades que encuentran tus clientes.
 
-- 02 / Priorizar ### Elegir qué merece atención Decidir las mejoras con más sentido para tus objetivos y recursos.
+- 02 / Priorizar Elegir qué merece atención: Decidir las mejoras con más sentido para tus objetivos y recursos.
 
-- 03 / Mejorar ### Ponerlo en marcha Aplicar los cambios acordados y comprobar qué ayuda a avanzar.
+- 03 / Mejorar Ponerlo en marcha: Aplicar los cambios acordados y comprobar qué ayuda a avanzar.
 
 Para quién encaja
 
@@ -1076,7 +1160,7 @@ Hablemos de tu situación
 
 Revisaremos tu caso y te responderemos para valorar el encaje y el siguiente paso.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Explorar Insights](https://aripa.es/recursos)
+[Solicitar análisis](https://aripa.es/#contacto) [Explorar Insights](https://aripa.es/recursos)
 
 ---
 
@@ -1144,7 +1228,7 @@ Hablemos de tu proyecto
 
 Explica qué quieres crear o mejorar y comparte tu URL si ya tienes una web. Revisaremos tu caso para valorar el siguiente paso.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Sobre Aripa](https://aripa.es/sobre-aripa)
+[Solicitar análisis](https://aripa.es/#contacto) [Sobre Aripa](https://aripa.es/sobre-aripa)
 
 ---
 
@@ -1194,7 +1278,7 @@ HABLEMOS DE TU PROYECTO
 
 Cuéntanos qué quieres mejorar. Revisaremos tu solicitud y te propondremos un siguiente paso si podemos ayudarte.
 
-[Ver SEO y contenido](https://aripa.es/servicios#capacidades-complementarias)
+[Ver SEO y contenido](https://aripa.es/seo-geo-para-pymes)
 
 [Solicitar análisis](https://aripa.es/#contacto)
 
@@ -2178,17 +2262,17 @@ Consultoría digital para pequeñas y medianas empresas
 
 Te ayudamos a que te encuentren, entiendan tu oferta y den el paso de contactarte. Combinamos SEO, web, conversión y medición para centrar tus recursos en lo que importa a tu negocio.
 
-[Solicitar análisis](https://aripa.es/marketing-digital-para-pymes#contacto)[Ver cómo te ayudamos](https://aripa.es/marketing-digital-para-pymes#soluciones-pymes)
+[Solicitar análisis](https://aripa.es/marketing-digital-para-pymes#contacto) [Ver cómo te ayudamos](https://aripa.es/marketing-digital-para-pymes#soluciones-pymes)
 
 Un proyecto nuevo o una mejora concreta. Definimos el alcance contigo.
 
 De la búsqueda a la oportunidad
 
-- 01 ## Que te encuentren Visibilidad en Google y buscadores con IA.
+- 01 Que te encuentren: Visibilidad en Google y buscadores con IA.
 
-- 02 ## Que te elijan Una web clara, útil y fácil de contactar.
+- 02 Que te elijan: Una web clara, útil y fácil de contactar.
 
-- 03 ## Que puedas medirlo Consultas reales, calidad y próximos pasos.
+- 03 Que puedas medirlo: Consultas reales, calidad y próximos pasos.
 Esquema de trabajo, no una previsión de resultados.
 
 Servicios de marketing digital para pymes
@@ -2203,7 +2287,7 @@ No todas las pymes necesitan una agencia generalista ni un paquete de servicios.
 
 Mejoramos la estructura y el contenido de tu web para búsquedas relevantes, incluido el SEO local y las experiencias de búsqueda con IA.
 
-[Ver servicios de SEO y GEO](https://aripa.es/servicios#capacidades-complementarias)
+[Ver servicios de SEO y GEO](https://aripa.es/seo-geo-para-pymes)
 
 02 · WEB
 
@@ -2235,11 +2319,11 @@ Cómo trabajamos
 
 Si tienes recursos limitados, lo importante no es hacer más acciones, sino saber cuáles tienen sentido para tu negocio.
 
-- 01 ### Entendemos tu situación Qué ofreces, a quién, cómo llegan tus clientes y qué quieres mejorar.
+- 01 Entendemos tu situación: Qué ofreces, a quién, cómo llegan tus clientes y qué quieres mejorar.
 
-- 02 ### Priorizamos Revisamos la web y los datos disponibles. Proponemos acciones, alcance y calendario.
+- 02 Priorizamos: Revisamos la web y los datos disponibles. Proponemos acciones, alcance y calendario.
 
-- 03 ### Aplicamos y medimos Según lo acordado, implementamos mejoras y comprobamos qué ocurre con los indicadores de negocio.
+- 03 Aplicamos y medimos: Según lo acordado, implementamos mejoras y comprobamos qué ocurre con los indicadores de negocio.
 
 Experiencia documentada
 
@@ -2289,7 +2373,7 @@ Insights para pymes
 
 ## Empieza por entender qué funciona.
 
-[Crecimiento**Growth marketing para pymes***Prioriza acciones para crecer con método y medición.*](https://aripa.es/growth-marketing-pymes)[Visibilidad**SEO local para pymes de servicios***Ayuda a quienes buscan tus servicios cerca de ellos.*](https://aripa.es/seo-local-pymes-servicios)[Conversión**Formulario de contacto para pymes***Reduce fricciones y mide solicitudes reales.*](https://aripa.es/formulario-contacto-pymes)
+[Crecimiento**Growth marketing para pymes***Prioriza acciones para crecer con método y medición.*](https://aripa.es/growth-marketing-pymes) [Visibilidad**SEO local para pymes de servicios***Ayuda a quienes buscan tus servicios cerca de ellos.*](https://aripa.es/seo-local-pymes-servicios) [Conversión**Formulario de contacto para pymes***Reduce fricciones y mide solicitudes reales.*](https://aripa.es/formulario-contacto-pymes)
 
 ## Hablemos de tu próximo paso.
 
@@ -2512,5 +2596,134 @@ HABLEMOS DE TU PROYECTO
 ## ¿Tienes una ficha de Google activa pero tu web no resuelve las dudas de quienes llegan desde ella?
 
 En Aripa podemos revisar la coherencia entre tu presencia local, las páginas de servicio y la medición de las consultas. [Descubre cómo trabajamos el marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes).
+
+[Solicitar análisis](https://aripa.es/#contacto)
+
+---
+
+Fuente HTML canónica: https://aripa.es/seo-geo-para-pymes
+
+Consultoría SEO y GEO para pequeñas y medianas empresas
+
+# Que encuentren tu negocio en buscadores y respuestas con IA.
+
+Revisamos si tu web responde a las búsquedas de tus futuros clientes, si explica bien lo que vendes y qué señales de visibilidad podemos medir. Empieza por descubrir qué cambiar y por qué.
+
+[Solicitar análisis](https://aripa.es/#contacto) [Ver qué incluye](https://aripa.es/seo-geo-para-pymes#alcance-seo-geo)
+
+Acordamos alcance, calendario y presupuesto antes de empezar. Sin posiciones ni citas garantizadas.
+
+De la pregunta a una oportunidad real
+
+- 01 Descubrirte: Que tu oferta se pueda encontrar en búsquedas relevantes.
+
+- 02 Entenderte: Que personas y herramientas puedan comprender qué haces, dónde y para quién.
+
+- 03 Comprobarlo: Contrastar visibilidad, citas observadas y consultas sin confundirlas.
+Esquema de trabajo, no una predicción de resultados.
+
+Diagnóstico SEO y GEO
+
+## Qué vamos a revisar y qué recibirás.
+
+Acotamos la revisión a las páginas y servicios que más importan a tu negocio. El diagnóstico puede contratarse por separado, sin obligación de implementar los cambios con Aripa.
+
+01 · ACCESO
+
+### Fundamentos técnicos
+
+Comprobamos descubrimiento, rastreo, indexabilidad, enlaces internos y la identificación de entidades que describen tu negocio. Si hay un obstáculo técnico, lo documentamos y priorizamos.
+
+[Guía de datos estructurados](https://aripa.es/datos-estructurados-pymes)
+
+02 · INTENCIÓN
+
+### Contenido que responde a una necesidad
+
+Revisamos consultas e intención de búsqueda, páginas de servicios, cobertura local cuando aplica y si tu oferta responde a dudas reales de contratación.
+
+[Guía para negocios locales](https://aripa.es/seo-local-pymes-servicios)
+
+03 · COMPRENSIÓN
+
+### Visibilidad en respuestas de IA
+
+Evaluamos que el contenido público sea accesible, consistente y comprensible. Definimos un conjunto de preguntas representativas para observar si la marca y sus páginas aparecen citadas.
+
+[Cómo preparar tus páginas](https://aripa.es/seo-busqueda-ia-paginas-servicio)
+
+04 · RESULTADOS
+
+### Un plan que puedas ejecutar
+
+Recibes hallazgos documentados, prioridades técnicas y de contenido, las páginas o recorridos afectados y un plan de medición. La implementación se acuerda aparte.
+
+[Ver nuestras formas de trabajar](https://aripa.es/servicios#ofertas)
+
+Un ejemplo de medición
+
+## No confundimos aparecer con conseguir clientes.
+
+Para una pyme de instalaciones, por ejemplo, podríamos observar consultas sobre el servicio, su zona de actuación y la elección de proveedor. Se acuerdan preguntas y condiciones de revisión antes de comparar periodos.
+
+- 01 Visibilidad orgánica: Consultas, impresiones, clics y páginas de entrada en Search Console, si tenemos acceso autorizado.
+
+- 02 Respuestas con IA: Repetimos preguntas observables y registramos presencia, citas y URLs de referencia. Los resultados pueden variar.
+
+- 03 Oportunidades reales: Origen de visitas y consultas confirmadas cuando existe medición fiable. Diferenciamos intención, tráfico y contacto.
+
+Las menciones observadas no son un volumen de búsquedas ni una garantía de recomendación. Los datos se interpretan con sus límites.
+
+Cómo trabajamos
+
+## Primero entender. Después, mejorar.
+
+- 01 Diagnóstico: Revisión de la web y de la información disponible, hipótesis y hoja de ruta priorizada.
+
+- 02 Implementación acordada: Si encaja, trabajamos un conjunto concreto de páginas, contenido o ajustes técnicos con un presupuesto definido para ese alcance.
+
+- 03 Seguimiento opcional: Revisamos las señales acordadas y decidimos contigo si hay otra mejora que merezca la pena.
+
+Preguntas frecuentes
+
+## Antes de contratar.
+
+SEO y GEO comparten principios, pero no prometemos apariciones ni resultados que no podamos medir.
+
+**¿Qué diferencia hay entre SEO y GEO?**
+
+SEO ayuda a que tu web pueda descubrirse y resultar relevante en buscadores. GEO analiza y mejora cómo se comprende y puede citarse tu contenido en respuestas generadas con IA. Comparten fundamentos y no son garantías de aparición.
+
+**¿Es imprescindible tener llms.txt o contenidos en Markdown?**
+
+No. Google explica que estos formatos no son necesarios para aparecer en sus respuestas generativas. Pueden facilitar el acceso de herramientas compatibles, pero no sustituyen una web indexable, clara y fiable.
+
+**¿Garantizáis salir en ChatGPT, Gemini o Google?**
+
+No. Las respuestas y resultados cambian según la consulta, el contexto y el sistema. Acordamos cómo observar la evolución, no una posición ni un número fijo de citas o clientes.
+
+**¿Qué necesito para iniciar el diagnóstico?**
+
+Tu web, información pública sobre tus servicios y el público al que quieres llegar. Si tienes Search Console o analítica y decides compartir acceso autorizado, podremos contrastar las señales con datos reales.
+
+**¿El diagnóstico incluye los cambios?**
+
+La revisión y la hoja de ruta son un trabajo independiente. Si quieres que apliquemos mejoras, definimos una fase de implementación concreta y su presupuesto antes de empezar.
+
+**¿Cuánto cuesta y cuándo se ven resultados?**
+
+Depende del alcance, la demanda, la situación de tu web y la competencia. Acordamos presupuesto y calendario antes de iniciar el trabajo y revisamos la evolución con criterios claros, sin prometer plazos de posicionamiento.
+
+Insights para pymes
+
+## Entender la búsqueda antes de cambiar tu web.
+
+[Fundamentos**SEO y GEO: visibilidad en la búsqueda con IA***Por qué el SEO sigue siendo la base.*](https://aripa.es/geo-vs-seo) [Contenido**Arquitectura de contenidos para SEO y GEO***Organizar preguntas y páginas con criterio.*](https://aripa.es/arquitectura-contenidos-seo-geo) [Marketing digital**Marketing digital para pymes***Conectar la búsqueda con una web que ayuda a convertir.*](https://aripa.es/marketing-digital-para-pymes)
+
+Referencia: [Google Search Central, funciones de búsqueda con IA y tu web](https://developers.google.com/search/docs/appearance/ai-features).
+
+## Hablemos de dónde te necesitan encontrar.
+
+Cuéntanos qué servicios ofreces, a quién quieres llegar y cuál es tu web. Si podemos ayudarte, te propondremos un alcance concreto antes de empezar.
 
 [Solicitar análisis](https://aripa.es/#contacto)

@@ -2,11 +2,11 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://aripa.es/</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/servicios</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/casos/shifta-auditoria/</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://aripa.es/geo-vs-seo</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/behavioral-economics-cro</loc>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://aripa.es/seo-busqueda-ia-paginas-servicio</loc>
-    <lastmod>2026-10-04</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/inp-web-movil-conversion</loc>
@@ -131,7 +131,7 @@
   </url>
   <url>
     <loc>https://aripa.es/marketing-digital-para-pymes</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://aripa.es/conversion-movil-vs-escritorio-ga4</loc>
@@ -139,6 +139,10 @@
   </url>
   <url>
     <loc>https://aripa.es/conseguir-resenas-google-pymes</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://aripa.es/seo-geo-para-pymes</loc>
     <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

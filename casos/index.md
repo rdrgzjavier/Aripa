@@ -62,4 +62,4 @@ Hablemos de tu proyecto
 
 Explica qué quieres crear o mejorar y comparte tu URL si ya tienes una web. Revisaremos tu caso para valorar el siguiente paso.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Sobre Aripa](https://aripa.es/sobre-aripa)
+[Solicitar análisis](https://aripa.es/#contacto) [Sobre Aripa](https://aripa.es/sobre-aripa)

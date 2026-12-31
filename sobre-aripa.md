@@ -28,7 +28,7 @@ También ejerce la docencia en el Posgrado en Gestión de Producto Digital de Sh
 
 Esa mirada práctica guía nuestro trabajo: diagnosticar antes de proponer, medir antes de escalar y explicar cada decisión con claridad.
 
-[Trayectoria en LinkedIn](https://www.linkedin.com/in/jro1)[Casos y experiencia](https://aripa.es/casos/)
+[Trayectoria en LinkedIn](https://www.linkedin.com/in/jro1) [Casos y experiencia](https://aripa.es/casos/)
 
 Nuestro método
 
@@ -36,11 +36,11 @@ Nuestro método
 
 Acordamos contigo qué necesita tu negocio, qué trabajo tiene sentido y cómo se sabrá si ha ayudado.
 
-- 01 / Diagnosticar ### Entender el punto de partida Revisar tu oferta, tu web y las dificultades que encuentran tus clientes.
+- 01 / Diagnosticar Entender el punto de partida: Revisar tu oferta, tu web y las dificultades que encuentran tus clientes.
 
-- 02 / Priorizar ### Elegir qué merece atención Decidir las mejoras con más sentido para tus objetivos y recursos.
+- 02 / Priorizar Elegir qué merece atención: Decidir las mejoras con más sentido para tus objetivos y recursos.
 
-- 03 / Mejorar ### Ponerlo en marcha Aplicar los cambios acordados y comprobar qué ayuda a avanzar.
+- 03 / Mejorar Ponerlo en marcha: Aplicar los cambios acordados y comprobar qué ayuda a avanzar.
 
 Para quién encaja
 
@@ -68,4 +68,4 @@ Hablemos de tu situación
 
 Revisaremos tu caso y te responderemos para valorar el encaje y el siguiente paso.
 
-[Solicitar análisis](https://aripa.es/#contacto)[Explorar Insights](https://aripa.es/recursos)
+[Solicitar análisis](https://aripa.es/#contacto) [Explorar Insights](https://aripa.es/recursos)
