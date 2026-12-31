@@ -4,6 +4,7 @@
 - [Home de Aripa](https://aripa.es/)
 - [Servicios de optimización digital](https://aripa.es/servicios)
 - [Marketing digital para pymes](https://aripa.es/marketing-digital-para-pymes): SEO y GEO, creación y mejora de webs, conversión y medición para captar oportunidades.
+- [Consultoría SEO y GEO para pymes](https://aripa.es/seo-geo-para-pymes): diagnóstico de visibilidad orgánica y en respuestas de IA, prioridades técnicas y de contenido y plan de medición.
 - [Insights](https://aripa.es/recursos)
 - [Casos y experiencia](https://aripa.es/casos/)
 - [Caso: Mamás de Cielo y Tierra](https://aripa.es/casos/mamas-de-cielo-y-tierra/)
@@ -71,3 +72,46 @@ Combina diseño, contenido, UX, analítica y optimización de conversión. La ex
 - [Política de privacidad](https://aripa.es/politica-privacidad)
 - [Política de cookies](https://aripa.es/politica-cookies)
 - [Aviso legal](https://aripa.es/aviso-legal)
+
+## Alternativas Markdown (generadas desde el sitemap)
+- [Contenido completo](https://aripa.es/llms-full.txt): representación textual de las páginas indexables.
+- [Aripa | Consultoría digital para pymes](https://aripa.es/index.md): equivalente de https://aripa.es/
+- [Servicios de optimización web para pymes | Aripa](https://aripa.es/servicios.md): equivalente de https://aripa.es/servicios
+- [Aripa | Auditoría web para SHIFTA](https://aripa.es/casos/shifta-auditoria/index.md): equivalente de https://aripa.es/casos/shifta-auditoria/
+- [Aripa | Web para Mamás de Cielo y Tierra](https://aripa.es/casos/mamas-de-cielo-y-tierra/index.md): equivalente de https://aripa.es/casos/mamas-de-cielo-y-tierra/
+- [Aripa | Insights de marketing digital](https://aripa.es/recursos.md): equivalente de https://aripa.es/recursos
+- [Aripa | SEO y visibilidad en IA](https://aripa.es/geo-vs-seo.md): equivalente de https://aripa.es/geo-vs-seo
+- [Economía del comportamiento aplicada al CRO | Aripa](https://aripa.es/behavioral-economics-cro.md): equivalente de https://aripa.es/behavioral-economics-cro
+- [Aripa | Landing pages para pymes](https://aripa.es/landing-pages-pymes.md): equivalente de https://aripa.es/landing-pages-pymes
+- [Aripa | Growth marketing para pymes](https://aripa.es/growth-marketing-pymes.md): equivalente de https://aripa.es/growth-marketing-pymes
+- [Aripa | Web, SEO y conversión](https://aripa.es/web-posicionada-negocio.md): equivalente de https://aripa.es/web-posicionada-negocio
+- [Aripa | Auditoría web para pymes](https://aripa.es/auditoria-web-pymes.md): equivalente de https://aripa.es/auditoria-web-pymes
+- [Aripa | Analítica web para pymes](https://aripa.es/analitica-pymes-decisiones.md): equivalente de https://aripa.es/analitica-pymes-decisiones
+- [Aripa | Contenidos SEO para pymes](https://aripa.es/contenido-seo-pymes.md): equivalente de https://aripa.es/contenido-seo-pymes
+- [Aripa | Captación de leads B2B](https://aripa.es/captacion-leads-b2b-pymes.md): equivalente de https://aripa.es/captacion-leads-b2b-pymes
+- [SEO local para pymes de servicios | Aripa](https://aripa.es/seo-local-pymes-servicios.md): equivalente de https://aripa.es/seo-local-pymes-servicios
+- [Aripa | Arquitectura de contenidos SEO](https://aripa.es/arquitectura-contenidos-seo-geo.md): equivalente de https://aripa.es/arquitectura-contenidos-seo-geo
+- [Sobre Aripa | Consultoría digital para pymes](https://aripa.es/sobre-aripa.md): equivalente de https://aripa.es/sobre-aripa
+- [Aripa | Casos y proyectos digitales](https://aripa.es/casos/index.md): equivalente de https://aripa.es/casos/
+- [Aripa | SEO para búsquedas con IA](https://aripa.es/seo-busqueda-ia-paginas-servicio.md): equivalente de https://aripa.es/seo-busqueda-ia-paginas-servicio
+- [Aripa | INP y rendimiento móvil](https://aripa.es/inp-web-movil-conversion.md): equivalente de https://aripa.es/inp-web-movil-conversion
+- [Aripa | GA4, consentimiento y leads](https://aripa.es/ga4-consentimiento-leads.md): equivalente de https://aripa.es/ga4-consentimiento-leads
+- [Aripa | Automatizar consultas](https://aripa.es/automatizar-consultas-pymes.md): equivalente de https://aripa.es/automatizar-consultas-pymes
+- [Aripa | Mejorar una web con poco tráfico](https://aripa.es/experimentar-poco-trafico.md): equivalente de https://aripa.es/experimentar-poco-trafico
+- [Aripa | Perfil de Empresa en Google para pymes](https://aripa.es/perfil-empresa-google-pymes.md): equivalente de https://aripa.es/perfil-empresa-google-pymes
+- [Aripa | Search Console para pymes](https://aripa.es/search-console-pymes.md): equivalente de https://aripa.es/search-console-pymes
+- [Aripa | Accesibilidad web para pymes](https://aripa.es/accesibilidad-web-pymes.md): equivalente de https://aripa.es/accesibilidad-web-pymes
+- [Aripa | LCP y velocidad web](https://aripa.es/lcp-web-pymes.md): equivalente de https://aripa.es/lcp-web-pymes
+- [Aripa | Datos estructurados para pymes](https://aripa.es/datos-estructurados-pymes.md): equivalente de https://aripa.es/datos-estructurados-pymes
+- [Formulario de contacto para pymes: qué pedir y qué quitar | Aripa](https://aripa.es/formulario-contacto-pymes.md): equivalente de https://aripa.es/formulario-contacto-pymes
+- [Cómo medir la calidad de los leads con GA4 y el CRM | Aripa](https://aripa.es/medir-calidad-leads-ga4-crm.md): equivalente de https://aripa.es/medir-calidad-leads-ga4-crm
+- [Cómo medir los clics para llamar en GA4 | Aripa](https://aripa.es/medir-llamadas-web-ga4.md): equivalente de https://aripa.es/medir-llamadas-web-ga4
+- [Cómo mostrar precios orientativos en una web de servicios | Aripa](https://aripa.es/precios-orientativos-web-servicios.md): equivalente de https://aripa.es/precios-orientativos-web-servicios
+- [Formulario o reserva online: qué conviene a tu pyme | Aripa](https://aripa.es/formulario-o-reserva-online-pymes.md): equivalente de https://aripa.es/formulario-o-reserva-online-pymes
+- [SEO local: ¿una página por cada localidad? | Aripa](https://aripa.es/seo-local-paginas-por-localidad.md): equivalente de https://aripa.es/seo-local-paginas-por-localidad
+- [Mensaje de confirmación de un formulario de contacto | Aripa](https://aripa.es/confirmacion-formulario-contacto.md): equivalente de https://aripa.es/confirmacion-formulario-contacto
+- [Cómo rediseñar tu web sin descuidar el SEO | Aripa](https://aripa.es/redisenar-web-sin-perder-seo.md): equivalente de https://aripa.es/redisenar-web-sin-perder-seo
+- [Marketing digital para pymes | Aripa](https://aripa.es/marketing-digital-para-pymes.md): equivalente de https://aripa.es/marketing-digital-para-pymes
+- [¿Por qué mi web convierte peor en móvil? Guía GA4 | Aripa](https://aripa.es/conversion-movil-vs-escritorio-ga4.md): equivalente de https://aripa.es/conversion-movil-vs-escritorio-ga4
+- [Cómo conseguir reseñas de Google auténticas para tu pyme | Aripa](https://aripa.es/conseguir-resenas-google-pymes.md): equivalente de https://aripa.es/conseguir-resenas-google-pymes
+- [SEO y GEO para pymes | Aripa](https://aripa.es/seo-geo-para-pymes.md): equivalente de https://aripa.es/seo-geo-para-pymes
